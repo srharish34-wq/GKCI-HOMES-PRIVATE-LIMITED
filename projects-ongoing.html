@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ongoing Projects | GKCI Homes Private Limited</title>
+  <meta name="description" content="View GKCI Homes' ongoing residential construction projects in Kelambakkam, Velachery, Besant Nagar and Mylapore, Chennai." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    
+.op-page-hero {
+  position: relative;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 20, 15, 0.88) 0%,
+      rgba(5, 20, 15, 0.70) 50%,
+      rgba(5, 20, 15, 0.35) 100%
+    ),
+    url("images/ongoing-hero.jpg") center center / cover no-repeat;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.op-page-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.op-hero-inner {
+  padding: 100px 0 90px;
+}
+
+    .op-page-hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(92,184,92,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(92,184,92,0.05) 1px, transparent 1px);
+      background-size: 52px 52px;
+    }
+    .op-page-hero::after {
+      content: 'ONGOING';
+      position: absolute;
+      right: -20px; bottom: -40px;
+      font-family: var(--font-accent);
+      font-size: clamp(6rem, 18vw, 16rem);
+      color: rgba(255,255,255,0.025);
+      line-height: 1;
+      pointer-events: none;
+      letter-spacing: -4px;
+    }
+    .op-hero-inner { position: relative; z-index: 2; text-align: center; }
+    .op-breadcrumb {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.8rem; color: rgba(255,255,255,0.45);
+      margin-bottom: 20px;
+    }
+    .op-breadcrumb a { color: rgba(255,255,255,0.45); transition: color 0.3s; }
+    .op-breadcrumb a:hover { color: var(--green-accent); }
+    .op-breadcrumb span { color: rgba(255,255,255,0.25); }
+    .op-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(92,184,92,0.12);
+      border: 1px solid rgba(92,184,92,0.35);
+      color: var(--green-accent);
+      padding: 7px 18px; border-radius: 40px;
+      font-size: 0.8rem; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .op-badge-dot {
+      width: 7px; height: 7px;
+      background: var(--green-accent); border-radius: 50%;
+      animation: badgePulse 2s ease infinite;
+    }
+    .op-page-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      font-weight: 900; color: var(--white);
+      margin-bottom: 16px; line-height: 1.15;
+    }
+    .op-page-title span { color: var(--green-accent); }
+    .op-page-sub {
+      font-size: 1rem; color: rgba(255,255,255,0.6);
+      max-width: 560px; margin: 0 auto 32px;
+      line-height: 1.7;
+    }
+    .op-chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .op-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.7);
+      padding: 7px 16px; border-radius: 20px;
+      font-size: 0.82rem; font-weight: 500;
+    }
+    .op-chip.active { background: rgba(92,184,92,0.15); border-color: rgba(92,184,92,0.4); color: var(--green-accent); }
+
+    /* ---- SUMMARY STRIP ---- */
+    .op-summary {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 0;
+    }
+    .op-summary-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      text-align: center;
+    }
+    .op-sum-item strong {
+      display: block;
+      font-family: var(--font-accent);
+      font-size: 2.2rem; line-height: 1;
+      color: var(--green-main);
+    }
+    .op-sum-item span { font-size: 0.8rem; color: var(--text-light); }
+
+    /* ---- FILTER BAR ---- */
+    .op-filter-bar {
+      background: var(--off-white);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      position: sticky; top: 68px; z-index: 50;
+    }
+    .op-filter-inner {
+      display: flex; align-items: center;
+      justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+    }
+    .op-filter-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .op-filter-btn {
+      padding: 8px 20px; border-radius: 20px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--text-mid);
+      font-size: 0.83rem; font-weight: 600;
+      cursor: pointer; transition: var(--transition);
+      font-family: var(--font-body);
+    }
+    .op-filter-btn:hover { border-color: var(--green-light); color: var(--green-main); }
+    .op-filter-btn.active { background: var(--green-main); border-color: var(--green-main); color: var(--white); }
+    .op-project-count { font-size: 0.85rem; color: var(--text-light); white-space: nowrap; flex-shrink: 0; }
+    .op-project-count strong { color: var(--green-main); }
+
+    /* ---- GRID ---- */
+    .op-projects-section { padding: 56px 0 80px; background: var(--light-gray); }
+    .op-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+    /* ---- CARD ---- */
+    .op-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(28px);
+    }
+    .op-card.visible { opacity: 1; transform: translateY(0); }
+    .op-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: var(--green-light); }
+
+    .op-card-img { position: relative; height: 280px; overflow: hidden; }
+    .op-card-img img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+      transition: transform 0.65s cubic-bezier(0.4,0,0.2,1);
+    }
+    .op-card:hover .op-card-img img { transform: scale(1.08); }
+
+    .op-status-ribbon {
+      position: absolute; top: 16px; left: 16px;
+      display: flex; align-items: center; gap: 6px;
+      background: rgba(26,31,26,0.85);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(92,184,92,0.4);
+      color: var(--green-accent);
+      padding: 5px 12px; border-radius: 20px;
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase;
+    }
+    .op-status-dot {
+      width: 6px; height: 6px;
+      background: var(--green-accent); border-radius: 50%;
+      animation: badgePulse 1.5s ease infinite;
+    }
+
+    .op-progress-overlay {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+      padding: 20px 16px 12px;
+    }
+    .op-progress-label {
+      display: flex; justify-content: space-between;
+      font-size: 0.72rem; color: rgba(255,255,255,0.75);
+      margin-bottom: 6px; font-weight: 600;
+    }
+    .op-progress-bar { height: 5px; background: rgba(255,255,255,0.2); border-radius: 3px; overflow: hidden; }
+    .op-progress-fill {
+      height: 100%;
+      background: linear-gradient(to right, var(--green-main), var(--green-accent));
+      border-radius: 3px;
+      transition: width 1.4s cubic-bezier(0.4,0,0.2,1) 0.3s;
+      width: 0 !important;
+    }
+    .op-card.visible .op-progress-fill { width: var(--progress) !important; }
+
+    .op-cat-tag {
+      position: absolute; top: 16px; right: 16px;
+      background: var(--green-main); color: var(--white);
+      padding: 4px 12px; border-radius: 12px;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.5px;
+    }
+
+    .op-card-body { padding: 20px 20px 22px; }
+    .op-card-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .op-card-loc { font-size: 0.75rem; color: var(--text-light); display: flex; align-items: center; gap: 4px; }
+    .op-card-loc::before { content: '📍'; font-size: 0.75rem; }
+    .op-card-date { font-size: 0.72rem; color: var(--text-light); margin-left: auto; display: flex; align-items: center; gap: 4px; }
+    .op-card-date::before { content: '🗓️'; font-size: 0.72rem; }
+    .op-card-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem; font-weight: 700;
+      color: var(--text-dark); margin-bottom: 8px; line-height: 1.3;
+    }
+    .op-card-desc { font-size: 0.82rem; color: var(--text-mid); line-height: 1.65; margin-bottom: 14px; }
+    .op-card-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 12px; border-top: 1px solid var(--border);
+    }
+    .op-card-type {
+      font-size: 0.72rem; font-weight: 700; color: var(--green-main);
+      background: var(--green-pale);
+      border: 1px solid rgba(46,125,50,0.2);
+      padding: 3px 10px; border-radius: 10px;
+    }
+    .op-card-area { font-size: 0.75rem; color: var(--text-light); display: flex; align-items: center; gap: 4px; }
+    .op-card-area::before { content: '📐'; font-size: 0.72rem; }
+
+    /* ---- LIGHTBOX ---- */
+    .op-lightbox {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 9000;
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+      padding: 20px;
+    }
+    .op-lightbox.open { opacity: 1; visibility: visible; }
+    .op-lb-inner {
+      position: relative; max-width: 900px; width: 100%;
+      border-radius: var(--radius-lg); overflow: hidden;
+      transform: scale(0.92);
+      transition: transform 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+    .op-lightbox.open .op-lb-inner { transform: scale(1); }
+    .op-lb-img { width: 100%; display: block; max-height: 80vh; object-fit: contain; background: #000; }
+    .op-lb-info { background: var(--dark-card); padding: 20px 24px; }
+    .op-lb-title { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+    .op-lb-sub { font-size: 0.82rem; color: rgba(255,255,255,0.5); }
+    .op-lb-close {
+      position: absolute; top: 16px; right: 16px;
+      width: 40px; height: 40px;
+      background: rgba(0,0,0,0.6); border: none; color: var(--white);
+      border-radius: 50%; font-size: 1.2rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition); z-index: 2;
+    }
+    .op-lb-close:hover { background: var(--green-main); }
+    .op-lb-nav {
+      position: absolute; top: 45%; transform: translateY(-50%);
+      width: 44px; height: 44px;
+      background: rgba(0,0,0,0.6); border: none; color: var(--white);
+      border-radius: 50%; font-size: 1.4rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition); z-index: 2;
+    }
+    .op-lb-nav:hover { background: var(--green-main); }
+    .op-lb-prev { left: 16px; }
+    .op-lb-next { right: 16px; }
+
+    /* ---- EMPTY ---- */
+    .op-empty { display: none; text-align: center; padding: 80px 20px; grid-column: 1 / -1; }
+    .op-empty.show { display: block; }
+    .op-empty-icon { font-size: 3rem; margin-bottom: 16px; }
+    .op-empty h4 { font-size: 1.2rem; font-weight: 700; color: var(--text-dark); margin-bottom: 8px; }
+    .op-empty p { font-size: 0.9rem; color: var(--text-light); }
+
+    /* ---- CTA STRIP ---- */
+    .op-cta-strip { background: var(--green-main); padding: 40px 0; }
+    .op-cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .op-cta-strip h3 { font-family: var(--font-display); font-size: clamp(1.3rem, 2.5vw, 1.8rem); font-weight: 700; color: var(--white); }
+    .op-cta-strip p { font-size: 0.9rem; color: rgba(255,255,255,0.75); margin-top: 4px; }
+    .op-cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .op-cta-btn-white {
+      background: var(--white); color: var(--green-main);
+      padding: 12px 28px; border-radius: var(--radius-sm);
+      font-weight: 700; font-size: 0.9rem; transition: var(--transition);
+    }
+    .op-cta-btn-white:hover { background: var(--off-white); transform: translateY(-2px); }
+    .op-cta-btn-outline {
+      background: transparent; color: var(--white);
+      padding: 12px 28px; border-radius: var(--radius-sm);
+      font-weight: 600; font-size: 0.9rem;
+      border: 1px solid rgba(255,255,255,0.5); transition: var(--transition);
+    }
+    .op-cta-btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.08); }
+
+    /* ---- RESPONSIVE ---- */
+    @media (max-width: 900px) {
+      .op-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+      .op-summary-row { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .op-grid { grid-template-columns: 1fr; gap: 16px; }
+      .op-card-img { height: 230px; }
+      .op-filter-inner { flex-direction: column; align-items: flex-start; }
+      .op-cta-inner { flex-direction: column; text-align: center; }
+      .op-cta-btns { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="GKCI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">GKCI Homes</span>
+          <span class="logo-tagline">Private Limited</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="dropdown">
+          <a href="services.html" class="nav-link">Services <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="services-construction.html">Construction Services</a></li>
+            <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+            <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+            <li><a href="services-design.html">Design & Project Management</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="projects.html" class="nav-link active">Projects <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="projects-ongoing.html">Ongoing Projects</a></li>
+            <li><a href="projects-completed.html">Completed Projects</a></li>
+          </ul>
+        </li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="enquiry.html" class="btn-enquiry">Get Free Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="op-page-hero">
+    <div class="container">
+      <div class="op-hero-inner">
+        <div class="op-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <a href="projects.html">Projects</a>
+          <span>›</span>
+          <span style="color:rgba(255,255,255,0.65)">Ongoing Projects</span>
+        </div>
+        <div class="op-badge"><span class="op-badge-dot"></span> Live Updates</div>
+        <h1 class="op-page-title">Currently <span>Under Construction</span></h1>
+        <p class="op-page-sub">A look at the residential projects GKCI Homes is actively building right now — apartments and independent houses in Kelambakkam, Velachery, Besant Nagar and Mylapore.</p>
+        <div class="op-chips">
+          <span class="op-chip active">🔄 5 Active Projects</span>
+          <span class="op-chip">🏠 Residential</span>
+          <span class="op-chip">📍 Chennai</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUMMARY STRIP -->
+  <div class="op-summary">
+    <div class="container">
+      <div class="op-summary-row">
+        <div class="op-sum-item"><strong>5</strong><span>Active Sites</span></div>
+        <div class="op-sum-item"><strong>39,577</strong><span>Total Sq.Ft Under Construction</span></div>
+        <div class="op-sum-item"><strong>4</strong><span>Locations in Chennai</span></div>
+        <div class="op-sum-item"><strong>100%</strong><span>Residential</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div class="op-filter-bar">
+    <div class="container">
+      <div class="op-filter-inner">
+        <div class="op-filter-btns">
+          <button class="op-filter-btn active" data-filter="all">All Projects</button>
+          <button class="op-filter-btn" data-filter="apartment">🏢 Apartments</button>
+          <button class="op-filter-btn" data-filter="house">🏠 Independent Houses</button>
+          <button class="op-filter-btn" data-filter="residential">🏘️ Large Residential</button>
+        </div>
+        <div class="op-project-count">
+          Showing <strong id="visibleCount">5</strong> of <strong>5</strong> projects
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <section class="op-projects-section">
+    <div class="container">
+      <div class="op-grid" id="opGrid">
+
+        <!-- CARD 1 : Kelambakkam Apartment -->
+        <div class="op-card" data-category="apartment"
+             data-title="Residential Apartment — Kelambakkam"
+             data-location="Kelambakkam, Chennai · 3,000 sq.ft"
+             data-img="images/kelambakkam-apartment.jpg">
+          <div class="op-card-img">
+            <img src="images/kelambakkam-apartment.jpg" alt="Residential Apartment Kelambakkam" loading="lazy" />
+            <div class="op-status-ribbon"><span class="op-status-dot"></span> Active</div>
+            <span class="op-cat-tag">Residential</span>
+            <div class="op-progress-overlay">
+              <div class="op-progress-label"><span>Construction Progress</span><span>55%</span></div>
+              <div class="op-progress-bar"><div class="op-progress-fill" style="--progress:55%"></div></div>
+            </div>
+          </div>
+          <div class="op-card-body">
+            <div class="op-card-meta">
+              <span class="op-card-loc">Kelambakkam, Chennai</span>
+              <span class="op-card-date">Est. Mar 2026</span>
+            </div>
+            <h3 class="op-card-title">Residential Apartment — Kelambakkam</h3>
+            <p class="op-card-desc">Multi-unit residential apartment with RCC framed structure, covered car parking and quality finishing. Structural work and brickwork are progressing on schedule.</p>
+            <div class="op-card-footer">
+              <span class="op-card-type">Apartment Construction</span>
+              <span class="op-card-area">3,000 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 : Kelambakkam House -->
+        <div class="op-card" data-category="house"
+             data-title="Independent House — Kelambakkam"
+             data-location="Kelambakkam, Chennai · 1,150 sq.ft"
+             data-img="images/kelambakkam-house.jpg">
+          <div class="op-card-img">
+            <img src="images/kelambakkam-house.jpg" alt="Independent House Kelambakkam" loading="lazy" />
+            <div class="op-status-ribbon"><span class="op-status-dot"></span> Active</div>
+            <span class="op-cat-tag">Residential</span>
+            <div class="op-progress-overlay">
+              <div class="op-progress-label"><span>Construction Progress</span><span>40%</span></div>
+              <div class="op-progress-bar"><div class="op-progress-fill" style="--progress:40%"></div></div>
+            </div>
+          </div>
+          <div class="op-card-body">
+            <div class="op-card-meta">
+              <span class="op-card-loc">Kelambakkam, Chennai</span>
+              <span class="op-card-date">Est. Jun 2026</span>
+            </div>
+            <h3 class="op-card-title">Independent House — Kelambakkam</h3>
+            <p class="op-card-desc">Compact, well-planned independent house designed for a family — efficient room layout, good ventilation and durable construction. Slab and wall works underway.</p>
+            <div class="op-card-footer">
+              <span class="op-card-type">Independent House</span>
+              <span class="op-card-area">1,150 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 : Velachery -->
+        <div class="op-card" data-category="residential"
+             data-title="Residential Project — Velachery"
+             data-location="Velachery, Chennai · 13,427 sq.ft"
+             data-img="images/velachery.jpg">
+          <div class="op-card-img">
+            <img src="images/velachery.jpg" alt="Residential Project Velachery" loading="lazy" />
+            <div class="op-status-ribbon"><span class="op-status-dot"></span> Active</div>
+            <span class="op-cat-tag">Residential</span>
+            <div class="op-progress-overlay">
+              <div class="op-progress-label"><span>Construction Progress</span><span>70%</span></div>
+              <div class="op-progress-bar"><div class="op-progress-fill" style="--progress:70%"></div></div>
+            </div>
+          </div>
+          <div class="op-card-body">
+            <div class="op-card-meta">
+              <span class="op-card-loc">Velachery, Chennai</span>
+              <span class="op-card-date">Est. Jan 2026</span>
+            </div>
+            <h3 class="op-card-title">Residential Project — Velachery</h3>
+            <p class="op-card-desc">Large residential construction of 13,427 sq.ft in a prime Velachery location. Structural frame is largely complete and finishing works are being planned.</p>
+            <div class="op-card-footer">
+              <span class="op-card-type">Residential Construction</span>
+              <span class="op-card-area">13,427 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4 : Besant Nagar -->
+        <div class="op-card" data-category="residential"
+             data-title="Residential Project — Besant Nagar"
+             data-location="Besant Nagar, Chennai · 14,000 sq.ft"
+             data-img="images/besant-nagar.jpg">
+          <div class="op-card-img">
+            <img src="images/besant-nagar.jpg" alt="Residential Project Besant Nagar" loading="lazy" />
+            <div class="op-status-ribbon"><span class="op-status-dot"></span> Active</div>
+            <span class="op-cat-tag">Residential</span>
+            <div class="op-progress-overlay">
+              <div class="op-progress-label"><span>Construction Progress</span><span>45%</span></div>
+              <div class="op-progress-bar"><div class="op-progress-fill" style="--progress:45%"></div></div>
+            </div>
+          </div>
+          <div class="op-card-body">
+            <div class="op-card-meta">
+              <span class="op-card-loc">Besant Nagar, Chennai</span>
+              <span class="op-card-date">Est. Apr 2026</span>
+            </div>
+            <h3 class="op-card-title">Residential Project — Besant Nagar</h3>
+            <p class="op-card-desc">14,000 sq.ft residential construction near the beach in Besant Nagar, built with quality materials and close site supervision. RCC works are in progress.</p>
+            <div class="op-card-footer">
+              <span class="op-card-type">Residential Construction</span>
+              <span class="op-card-area">14,000 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 5 : Mylapore Apartment -->
+        <div class="op-card" data-category="apartment"
+             data-title="Residential Apartment — Mylapore"
+             data-location="Mylapore, Chennai · 8,000 sq.ft"
+             data-img="images/mylapore-apartment.jpg">
+          <div class="op-card-img">
+            <img src="images/mylapore-apartment.jpg" alt="Residential Apartment Mylapore" loading="lazy" />
+            <div class="op-status-ribbon"><span class="op-status-dot"></span> Active</div>
+            <span class="op-cat-tag">Residential</span>
+            <div class="op-progress-overlay">
+              <div class="op-progress-label"><span>Construction Progress</span><span>60%</span></div>
+              <div class="op-progress-bar"><div class="op-progress-fill" style="--progress:60%"></div></div>
+            </div>
+          </div>
+          <div class="op-card-body">
+            <div class="op-card-meta">
+              <span class="op-card-loc">Mylapore, Chennai</span>
+              <span class="op-card-date">Est. Feb 2026</span>
+            </div>
+            <h3 class="op-card-title">Residential Apartment — Mylapore</h3>
+            <p class="op-card-desc">8,000 sq.ft apartment building in the heart of Mylapore with well-planned units, parking and common areas. Masonry and plastering works are underway.</p>
+            <div class="op-card-footer">
+              <span class="op-card-type">Apartment Construction</span>
+              <span class="op-card-area">8,000 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Empty state -->
+        <div class="op-empty" id="opEmpty">
+          <div class="op-empty-icon">🔍</div>
+          <h4>No Projects in This Category</h4>
+          <p>Check back soon — we're always starting new projects!</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="op-cta-strip">
+    <div class="container">
+      <div class="op-cta-inner">
+        <div>
+          <h3>Want to Start Your Project?</h3>
+          <p>Join our growing list of satisfied clients. Get a free consultation today.</p>
+        </div>
+        <div class="op-cta-btns">
+          <a href="enquiry.html" class="op-cta-btn-white">Get Free Quote</a>
+          <a href="projects-completed.html" class="op-cta-btn-outline">View Completed Projects →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="GKCI Logo" />
+              <div>
+                <span class="footer-logo-name">GKCI Homes</span>
+                <span class="footer-logo-sub">Private Limited</span>
+              </div>
+            </div>
+            <p>Building Dreams, Creating Spaces, Delivering Excellence. Your trusted partner since 2010.</p>
+            <div class="footer-socials">
+              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              </a>
+              <a href="tel:+919841308772" class="social-btn call" aria-label="Call">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Projects</h4>
+            <ul class="footer-links">
+              <li><a href="projects-ongoing.html">Ongoing Projects</a></li>
+              <li><a href="projects-completed.html">Completed Projects</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul class="footer-links">
+              <li><a href="services-construction.html">Construction Services</a></li>
+              <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+              <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+              <li><a href="services-design.html">Design & Project Mgmt</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+              <li><span class="fc-icon">📞</span><a href="tel:+919841308772">+91-9841308772</a></li>
+              <li><span class="fc-icon">📧</span><a href="mailto:chakravarthy64@gmail.com">chakravarthy64@gmail.com</a></li>
+              <li><span class="fc-icon">📍</span><span>22/12, 1st Cross Street, Shastri Nagar, Adyar, Chennai-600020</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 GKCI Homes Private Limited. All Rights Reserved.</p>
+        <p>Formerly known as <em>GK Construction and Interiors</em> | Designed with ❤️ in Chennai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <a href="https://wa.me/919841308772" target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+    </a>
+    <a href="tel:+919841308772" class="float-btn call-btn" data-tooltip="Call Us">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+    <a href="enquiry.html" class="float-btn enquiry-btn" data-tooltip="Quick Enquiry">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+    </a>
+  </div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+
+    // Header scroll + back to top
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (header) header.classList.toggle('scrolled', window.scrollY > 60);
+      const btt = document.getElementById('backToTop');
+      if (btt) btt.classList.toggle('visible', window.scrollY > 400);
+    }, { passive: true });
+    document.getElementById('backToTop')?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger?.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+      document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+    });
+
+    // Cards reveal + progress animation
+    const cards = document.querySelectorAll('.op-card');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 80);
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach((card, i) => {
+      card.style.transition = `opacity 0.55s ease ${i * 0.06}s, transform 0.55s ease ${i * 0.06}s, box-shadow 0.3s ease, border-color 0.3s ease`;
+      revealObs.observe(card);
+    });
+
+    // Filter
+    const filterBtns = document.querySelectorAll('.op-filter-btn');
+    const empty      = document.getElementById('opEmpty');
+    const countEl    = document.getElementById('visibleCount');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.filter;
+        let visible = 0;
+        cards.forEach(card => {
+          const match = cat === 'all' || card.dataset.category === cat;
+          card.style.display = match ? '' : 'none';
+          if (match) {
+            visible++;
+            card.classList.remove('visible');
+            setTimeout(() => card.classList.add('visible'), 50 * visible);
+          }
+        });
+        countEl.textContent = visible;
+        empty.classList.toggle('show', visible === 0);
+      });
+    });
+
+    // Lightbox
+    const lightbox = document.createElement('div');
+    lightbox.className = 'op-lightbox';
+    lightbox.innerHTML = `
+      <div class="op-lb-inner">
+        <button class="op-lb-close" id="lbClose" aria-label="Close">✕</button>
+        <button class="op-lb-nav op-lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+        <button class="op-lb-nav op-lb-next" id="lbNext" aria-label="Next">›</button>
+        <img class="op-lb-img" id="lbImg" src="" alt="" />
+        <div class="op-lb-info">
+          <div class="op-lb-title" id="lbTitle"></div>
+          <div class="op-lb-sub" id="lbSub"></div>
+        </div>
+      </div>`;
+    document.body.appendChild(lightbox);
+
+    let lbIndex = 0;
+    const getVisible = () => [...cards].filter(c => c.style.display !== 'none');
+
+    const openLb = (idx) => {
+      const visible = getVisible();
+      if (!visible.length) return;
+      lbIndex = (idx + visible.length) % visible.length;
+      const card = visible[lbIndex];
+      document.getElementById('lbImg').src = card.dataset.img;
+      document.getElementById('lbImg').alt = card.dataset.title;
+      document.getElementById('lbTitle').textContent = card.dataset.title;
+      document.getElementById('lbSub').textContent = card.dataset.location;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+    const closeLb = () => {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    };
+
+    cards.forEach(card => {
+      card.querySelector('.op-card-img').addEventListener('click', () => {
+        openLb(getVisible().indexOf(card));
+      });
+    });
+
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', () => openLb(lbIndex - 1));
+    document.getElementById('lbNext').addEventListener('click', () => openLb(lbIndex + 1));
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLb(); });
+    document.addEventListener('keydown', e => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowLeft') openLb(lbIndex - 1);
+      if (e.key === 'ArrowRight') openLb(lbIndex + 1);
+    });
+
+    // Scroll progress bar
+    const bar = document.createElement('div');
+    bar.style.cssText = 'position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#2E7D32,#76C442);z-index:9999;width:0;pointer-events:none;transition:width .1s;';
+    document.body.appendChild(bar);
+    window.addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
+    }, { passive: true });
+
+    // Floating buttons entrance
+    setTimeout(() => {
+      const fb = document.getElementById('floatingButtons');
+      if (fb) {
+        Object.assign(fb.style, { opacity: '0', transform: 'translateX(60px)', transition: 'opacity .6s ease,transform .6s ease' });
+        requestAnimationFrame(() => requestAnimationFrame(() => { fb.style.opacity = '1'; fb.style.transform = 'translateX(0)'; }));
+      }
+    }, 800);
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Construction Services | GKCI Homes Private Limited</title>
+  <meta name="description" content="GKCI Homes offers end-to-end construction services — residential villas, commercial complexes, industrial warehouses, and infrastructure projects across Chennai & Tamil Nadu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="construction.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="GKCI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">GKCI Homes</span>
+          <span class="logo-tagline">Private Limited</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="dropdown">
+          <a href="services.html" class="nav-link active">Services <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="services-construction.html">Construction Services</a></li>
+            <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+            <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+            <li><a href="services-design.html">Design & Project Management</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="projects.html" class="nav-link">Projects <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="projects-ongoing.html">Ongoing Projects</a></li>
+            <li><a href="projects-completed.html">Completed Projects</a></li>
+          </ul>
+        </li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="enquiry.html" class="btn-enquiry">Get Free Quote</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="cs-hero">
+    <div class="cs-hero-bg">
+      <img src="images/construction-hero.jpg" alt="GKCI Construction" class="cs-hero-img" />
+      <div class="cs-hero-overlay"></div>
+      <!-- Animated diagonal stripes -->
+      <div class="cs-hero-stripes">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="container">
+      <div class="cs-hero-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="bc-sep">›</span>
+          <a href="services.html">Services</a>
+          <span class="bc-sep">›</span>
+          <span>Construction Services</span>
+        </div>
+        <div class="cs-hero-label">
+          <span class="label-icon">🏗️</span> Construction Services
+        </div>
+        <h1 class="cs-hero-title">
+          We Build <span class="green-text">Every Vision</span><br/>Into Reality
+        </h1>
+        <p class="cs-hero-sub">From luxury villas to industrial warehouses — GKCI Homes delivers end-to-end construction with quality materials, skilled engineers, and on-time completion across Tamil Nadu.</p>
+        <div class="cs-hero-actions">
+          <a href="enquiry.html" class="btn-primary">Get Free Estimate</a>
+          <a href="#services-list" class="btn-outline cs-scroll-btn">Explore Services ↓</a>
+        </div>
+        <div class="cs-hero-chips">
+          <span>🏠 Residential</span>
+          <span>🏢 Commercial</span>
+          <span>🏭 Industrial</span>
+          <span>🏗️ Infrastructure</span>
+        </div>
+      </div>
+    </div>
+    <!-- Big background text -->
+    <div class="cs-hero-bgtext">BUILD</div>
+  </section>
+
+  <!-- ===== QUICK STATS ===== -->
+  <div class="cs-stats-bar">
+    <div class="container">
+      <div class="cs-stats-row">
+        <div class="cs-stat reveal-up">
+          <span class="cs-stat-num" data-target="100">0</span><span class="cs-stat-unit">+</span>
+          <span class="cs-stat-label">Projects Completed</span>
+        </div>
+        <div class="cs-stat-div"></div>
+        <div class="cs-stat reveal-up" style="--delay:0.1s">
+          <span class="cs-stat-num" data-target="200">0</span><span class="cs-stat-unit">K+</span>
+          <span class="cs-stat-label">Sq.Ft Constructed</span>
+        </div>
+        <div class="cs-stat-div"></div>
+        <div class="cs-stat reveal-up" style="--delay:0.2s">
+          <span class="cs-stat-num" data-target="14">0</span><span class="cs-stat-unit">+</span>
+          <span class="cs-stat-label">Years Experience</span>
+        </div>
+        <div class="cs-stat-div"></div>
+        <div class="cs-stat reveal-up" style="--delay:0.3s">
+          <span class="cs-stat-num" data-target="4">0</span><span class="cs-stat-unit"></span>
+          <span class="cs-stat-label">Construction Categories</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES LIST ===== -->
+  <section class="cs-services section-pad" id="services-list">
+    <div class="container">
+
+      <!-- ---- 01 RESIDENTIAL ---- -->
+      <div class="cs-service-block reveal-up" id="residential">
+        <div class="csb-header">
+          <div class="csb-num">01</div>
+          <div class="csb-title-wrap">
+            <span class="csb-icon">🏠</span>
+            <div>
+              <h2>Residential Construction</h2>
+              <p>Building homes that families love — designed for comfort, safety, and lasting value.</p>
+            </div>
+          </div>
+          <a href="enquiry.html" class="csb-cta-btn">Get Quote →</a>
+        </div>
+
+        <div class="csb-body">
+          <div class="csb-image reveal-left">
+            <img src="images/residential-construction.jpg" alt="Residential Construction" />
+            <div class="csb-img-badge">
+              <span>🏆 Most Popular</span>
+            </div>
+          </div>
+          <div class="csb-details reveal-right">
+            <div class="csb-sub-services">
+              <div class="css-item">
+                <div class="css-icon">🏡</div>
+                <div>
+                  <h4>Independent Houses</h4>
+                  <p>Custom-designed G+1, G+2 independent houses built to your specifications with premium quality finishing.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏰</div>
+                <div>
+                  <h4>Luxury Villas</h4>
+                  <p>High-end luxury villas with premium interiors, landscaped gardens, and smart home features.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏘️</div>
+                <div>
+                  <h4>Row Houses & Duplex Homes</h4>
+                  <p>Space-efficient row house and duplex constructions perfect for gated community developments.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏢</div>
+                <div>
+                  <h4>Apartment Buildings</h4>
+                  <p>Multi-storey apartment construction with modern amenities, parking, and common area facilities.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏬</div>
+                <div>
+                  <h4>Residential Flats</h4>
+                  <p>Quality flat construction for individual and bulk buyers with flexible floor plan options.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🌳</div>
+                <div>
+                  <h4>Gated Community Projects</h4>
+                  <p>End-to-end gated community development including roads, amenities, and security systems.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="csb-divider"></div>
+
+      <!-- ---- 02 COMMERCIAL ---- -->
+      <div class="cs-service-block reveal-up" id="commercial">
+        <div class="csb-header">
+          <div class="csb-num">02</div>
+          <div class="csb-title-wrap">
+            <span class="csb-icon">🏢</span>
+            <div>
+              <h2>Commercial Construction</h2>
+              <p>Robust, high-quality commercial structures built for business growth and long-term performance.</p>
+            </div>
+          </div>
+          <a href="enquiry.html" class="csb-cta-btn">Get Quote →</a>
+        </div>
+
+        <div class="csb-body reverse">
+          <div class="csb-details reveal-left">
+            <div class="csb-sub-services">
+              <div class="css-item">
+                <div class="css-icon">🏪</div>
+                <div>
+                  <h4>Commercial Complexes</h4>
+                  <p>Multi-purpose commercial complexes with flexible layouts for retail, office, and service spaces.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🛒</div>
+                <div>
+                  <h4>Shopping Complexes</h4>
+                  <p>Modern shopping complex construction with proper parking, service corridors, and safety systems.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏦</div>
+                <div>
+                  <h4>Office Buildings</h4>
+                  <p>Professional office buildings designed for productivity — from small business centres to corporate towers.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏬</div>
+                <div>
+                  <h4>Retail Showrooms</h4>
+                  <p>Retail showroom construction with excellent frontage, display spaces, and customer experience design.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">💼</div>
+                <div>
+                  <h4>Business Centers</h4>
+                  <p>Integrated business centers with shared amenities, conference facilities, and modern infrastructure.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🌆</div>
+                <div>
+                  <h4>Mixed-Use Developments</h4>
+                  <p>Complex mixed-use projects combining residential, retail, and commercial spaces in one development.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="csb-image reveal-right">
+            <img src="images/commercial-construction.jpg" alt="Commercial Construction" />
+          </div>
+        </div>
+      </div>
+
+      <div class="csb-divider"></div>
+
+      <!-- ---- 03 INDUSTRIAL ---- -->
+      <div class="cs-service-block reveal-up" id="industrial">
+        <div class="csb-header">
+          <div class="csb-num">03</div>
+          <div class="csb-title-wrap">
+            <span class="csb-icon">🏭</span>
+            <div>
+              <h2>Industrial Construction</h2>
+              <p>Heavy-duty industrial structures engineered for maximum durability, safety, and operational efficiency.</p>
+            </div>
+          </div>
+          <a href="enquiry.html" class="csb-cta-btn">Get Quote →</a>
+        </div>
+
+        <div class="csb-body">
+          <div class="csb-image reveal-left">
+            <img src="images/industrial-construction.jpg" alt="Industrial Construction" />
+          </div>
+          <div class="csb-details reveal-right">
+            <div class="csb-sub-services">
+              <div class="css-item">
+                <div class="css-icon">🏭</div>
+                <div>
+                  <h4>Industrial Warehouses</h4>
+                  <p>Large-span warehouse construction with high bay storage, loading docks, and fire safety systems.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">⚙️</div>
+                <div>
+                  <h4>Factory Buildings</h4>
+                  <p>Purpose-built factory structures with heavy floor loads, crane provisions, and ventilation systems.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🏗️</div>
+                <div>
+                  <h4>Industrial Sheds</h4>
+                  <p>Pre-engineered and RCC industrial sheds for manufacturing, storage, and workshop applications.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🚛</div>
+                <div>
+                  <h4>Logistics Centers</h4>
+                  <p>Logistics and distribution center construction with truck bays, mezzanine floors, and racking provisions.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">📦</div>
+                <div>
+                  <h4>Storage Facilities</h4>
+                  <p>Climate-controlled and open storage facilities for industrial, agricultural, and commercial use.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="csb-divider"></div>
+
+      <!-- ---- 04 INFRASTRUCTURE ---- -->
+      <div class="cs-service-block reveal-up" id="infrastructure">
+        <div class="csb-header">
+          <div class="csb-num">04</div>
+          <div class="csb-title-wrap">
+            <span class="csb-icon">🏗️</span>
+            <div>
+              <h2>Infrastructure & Specialized Projects</h2>
+              <p>Specialized civil works and infrastructure projects that demand technical expertise and precision.</p>
+            </div>
+          </div>
+          <a href="enquiry.html" class="csb-cta-btn">Get Quote →</a>
+        </div>
+
+        <div class="csb-body reverse">
+          <div class="csb-details reveal-left">
+            <div class="csb-sub-services">
+              <div class="css-item">
+                <div class="css-icon">🏙️</div>
+                <div>
+                  <h4>Multi-Storey Buildings</h4>
+                  <p>High-rise and multi-storey building construction with structural engineering, lifts, and all MEP works.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🅿️</div>
+                <div>
+                  <h4>Car Parking Structures</h4>
+                  <p>Multi-level car parking construction with ramp design, waterproofing, and traffic management systems.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">⬇️</div>
+                <div>
+                  <h4>Basement Construction</h4>
+                  <p>Deep basement excavation and construction with retaining walls, waterproofing, and drainage systems.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🧱</div>
+                <div>
+                  <h4>Compound Walls</h4>
+                  <p>RCC and brick compound wall construction for residential, commercial, and industrial properties.</p>
+                </div>
+              </div>
+              <div class="css-item">
+                <div class="css-icon">🌍</div>
+                <div>
+                  <h4>Site Development Works</h4>
+                  <p>Complete site development — grading, drainage, road laying, utilities, and landscaping works.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="csb-image reveal-right">
+            <img src="images/infrastructure-construction.jpg" alt="Infrastructure Construction" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== OUR CONSTRUCTION PROCESS ===== -->
+  <section class="cs-process section-pad bg-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label light">How We Work</div>
+        <h2 class="section-title light">Our Construction <span class="green-text">Process</span></h2>
+        <p class="section-desc light">A proven, transparent process from first meeting to final handover</p>
+      </div>
+      <div class="cs-process-steps">
+        <div class="cp-step reveal-up" style="--delay:0.05s">
+          <div class="cp-connector"></div>
+          <div class="cp-num">01</div>
+          <div class="cp-icon">💬</div>
+          <h4>Initial Consultation</h4>
+          <p>We understand your vision, land details, budget, and timeline in a free initial consultation.</p>
+        </div>
+        <div class="cp-step reveal-up" style="--delay:0.1s">
+          <div class="cp-connector"></div>
+          <div class="cp-num">02</div>
+          <div class="cp-icon">📐</div>
+          <h4>Design & Planning</h4>
+          <p>Our architects create 2D plans, 3D visualizations, and structural drawings for your approval.</p>
+        </div>
+        <div class="cp-step reveal-up" style="--delay:0.15s">
+          <div class="cp-connector"></div>
+          <div class="cp-num">03</div>
+          <div class="cp-icon">📋</div>
+          <h4>Estimation & Agreement</h4>
+          <p>Detailed cost estimation, material schedule, and transparent work agreement with clear milestones.</p>
+        </div>
+        <div class="cp-step reveal-up" style="--delay:0.2s">
+          <div class="cp-connector"></div>
+          <div class="cp-num">04</div>
+          <div class="cp-icon">🏗️</div>
+          <h4>Construction</h4>
+          <p>Skilled team executes construction with quality materials, regular site supervision, and progress updates.</p>
+        </div>
+        <div class="cp-step reveal-up" style="--delay:0.25s">
+          <div class="cp-connector"></div>
+          <div class="cp-num">05</div>
+          <div class="cp-icon">🔍</div>
+          <h4>Quality Check</h4>
+          <p>Rigorous quality inspection at each stage — structural, MEP, finishing — before proceeding.</p>
+        </div>
+        <div class="cp-step reveal-up" style="--delay:0.3s">
+          <div class="cp-num">06</div>
+          <div class="cp-icon">🏠</div>
+          <h4>Handover</h4>
+          <p>Final walkthrough, documentation handover, and dedicated post-construction support for 1 year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE FOR CONSTRUCTION ===== -->
+  <section class="cs-why section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Why GKCI Construction</div>
+        <h2 class="section-title">Built Different, <span class="green-text">Built Better</span></h2>
+      </div>
+      <div class="cs-why-grid">
+        <div class="cw-card reveal-up" style="--delay:0.05s">
+          <div class="cw-icon-wrap"><span>🧱</span></div>
+          <h4>Premium Materials Only</h4>
+          <p>We source cement, steel, bricks, and all materials only from certified, grade-A suppliers. No shortcuts.</p>
+        </div>
+        <div class="cw-card reveal-up" style="--delay:0.1s">
+          <div class="cw-icon-wrap"><span>👷</span></div>
+          <h4>Experienced Engineers</h4>
+          <p>Our site team includes qualified civil engineers, supervisors, and skilled tradespeople on every project.</p>
+        </div>
+        <div class="cw-card reveal-up" style="--delay:0.15s">
+          <div class="cw-icon-wrap"><span>📅</span></div>
+          <h4>On-Time Delivery</h4>
+          <p>We follow strict project schedules with milestone-based tracking — delivering on time, every time.</p>
+        </div>
+        <div class="cw-card reveal-up" style="--delay:0.2s">
+          <div class="cw-icon-wrap"><span>💰</span></div>
+          <h4>Transparent Pricing</h4>
+          <p>Detailed BOQ-based quotations. No hidden charges. You know exactly where every rupee goes.</p>
+        </div>
+        <div class="cw-card reveal-up" style="--delay:0.25s">
+          <div class="cw-icon-wrap"><span>📋</span></div>
+          <h4>Legal Compliance</h4>
+          <p>Full assistance with building permits, CMDA approvals, and all statutory requirements for your project.</p>
+        </div>
+        <div class="cw-card reveal-up" style="--delay:0.3s">
+          <div class="cw-icon-wrap"><span>🛡️</span></div>
+          <h4>Post-Construction Support</h4>
+          <p>1-year defect liability period with free rectification of any construction-related issues after handover.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MATERIALS WE USE ===== -->
+  <section class="cs-materials section-pad bg-green-light">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Quality Assurance</div>
+        <h2 class="section-title">Materials & <span class="green-text">Standards We Follow</span></h2>
+        <p class="section-desc">We only use certified, grade-A construction materials from trusted manufacturers</p>
+      </div>
+      <div class="cs-materials-grid">
+        <div class="cm-item reveal-up" style="--delay:0.05s">
+          <div class="cm-icon">🧱</div>
+          <h4>Cement</h4>
+          <p>OPC 53-grade cement from top brands — Ultratech, ACC, Dalmia</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.08s">
+          <div class="cm-icon">⚙️</div>
+          <h4>Steel & TMT Bars</h4>
+          <p>Fe-500D grade TMT bars from TATA, JSW, SAIL for structural strength</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.11s">
+          <div class="cm-icon">🟫</div>
+          <h4>Bricks & Blocks</h4>
+          <p>First-class wire-cut bricks and AAC blocks for walls and partitions</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.14s">
+          <div class="cm-icon">🪟</div>
+          <h4>Doors & Windows</h4>
+          <p>UPVC / aluminium windows and solid core doors with good hardware</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.17s">
+          <div class="cm-icon">🚿</div>
+          <h4>Plumbing & Sanitary</h4>
+          <p>ISI-marked CPVC / UPVC pipes, top-brand bathroom fittings</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.2s">
+          <div class="cm-icon">⚡</div>
+          <h4>Electrical</h4>
+          <p>ISI-certified wiring, MCBs, and switches — Legrand, Havells, Anchor</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.23s">
+          <div class="cm-icon">🪨</div>
+          <h4>Flooring</h4>
+          <p>Vitrified tiles, granite, marble from Kajaria, Somany, and Orientbell</p>
+        </div>
+        <div class="cm-item reveal-up" style="--delay:0.26s">
+          <div class="cm-icon">🎨</div>
+          <h4>Paints & Finishes</h4>
+          <p>Asian Paints / Berger exterior emulsion and interior premium emulsion</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="cs-faq section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Common Questions</div>
+        <h2 class="section-title">Construction <span class="green-text">FAQs</span></h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item reveal-up" style="--delay:0.05s">
+          <button class="faq-q">What is the cost per sq.ft for residential construction in Chennai?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Construction cost in Chennai typically ranges from ₹1,800 to ₹3,500+ per sq.ft depending on specifications, material grade, and design complexity. We provide a detailed cost estimate after a free site visit and consultation.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.08s">
+          <button class="faq-q">How long does it take to build an independent house?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>A typical G+1 independent house (1,500–2,500 sq.ft) takes 10–14 months from foundation to handover. Timeline varies based on size, design complexity, and material availability. We provide a project-specific schedule before starting.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.11s">
+          <button class="faq-q">Do you help with building plan approvals and CMDA permits?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes, we provide complete assistance with building plan drawing, CMDA/DTCP approvals, and all statutory permits required for your project. Our team handles the entire documentation process.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.14s">
+          <button class="faq-q">What payment structure do you follow for construction projects?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We follow a milestone-based payment structure tied to construction stages — foundation, ground floor slab, first floor slab, roofing, finishing, and handover. This ensures you pay only as work progresses.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.17s">
+          <button class="faq-q">Do you offer construction on a labour-only contract basis?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes, we offer both full construction contracts (materials + labour) and labour-only contracts where you supply materials and we provide skilled manpower and project management.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.2s">
+          <button class="faq-q">Is there a warranty after construction handover?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes. We provide a 1-year defect liability period after handover, during which we rectify any construction-related issues free of charge. Structural warranty terms are specified in the work agreement.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content reveal-up">
+        <h2>Start Your Construction <span class="green-text">Journey Today</span></h2>
+        <p>Get a free site visit, design consultation, and detailed cost estimate from our construction experts.</p>
+        <div class="cta-btns">
+          <a href="enquiry.html" class="btn-primary-light">Get Free Quote</a>
+          <a href="tel:+919841308772" class="btn-outline-light">📞 +91-9841308772</a>
+        </div>
+        <div class="cta-contact-info">
+          <span>📧 chakravarthy64@gmail.com</span>
+          <span>📍 22/12, 1st Cross Street, Shastri Nagar, Adyar, Chennai-600020</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="GKCI Logo" />
+              <div><span class="footer-logo-name">GKCI Homes</span><span class="footer-logo-sub">Private Limited</span></div>
+            </div>
+            <p>Building Dreams, Creating Spaces, Delivering Excellence. Your trusted partner for construction, interiors & renovation since 2010.</p>
+            <div class="footer-socials">
+              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+              <a href="tel:+919841308772" class="social-btn call" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Construction Types</h4>
+            <ul class="footer-links">
+              <li><a href="#residential">Residential Construction</a></li>
+              <li><a href="#commercial">Commercial Construction</a></li>
+              <li><a href="#industrial">Industrial Construction</a></li>
+              <li><a href="#infrastructure">Infrastructure Projects</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Other Services</h4>
+            <ul class="footer-links">
+              <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+              <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+              <li><a href="services-design.html">Design & Project Mgmt</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+              <li><span class="fc-icon">📞</span><a href="tel:+919841308772">+91-9841308772</a></li>
+              <li><span class="fc-icon">📧</span><a href="mailto:chakravarthy64@gmail.com">chakravarthy64@gmail.com</a></li>
+              <li><span class="fc-icon">📍</span><span>22/12, 1st Cross Street, Shastri Nagar, Adyar, Chennai-600020</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 GKCI Homes Private Limited. All Rights Reserved.</p>
+        <p>Formerly known as <em>GK Construction and Interiors</em> | Designed with ❤️ in Chennai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <a href="https://wa.me/919841308772?text=Hello! I'm interested in Construction Services." target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+    <a href="tel:+919841308772" class="float-btn call-btn" data-tooltip="Call Us Now"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+    <a href="https://instagram.com" target="_blank" class="float-btn insta-btn" data-tooltip="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+    <a href="enquiry.html" class="float-btn enquiry-btn" data-tooltip="Quick Enquiry"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg></a>
+  </div>
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+  <script src="construction.js"></script>
+</body>
+</html>

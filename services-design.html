@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design & Project Management | GKCI Homes Private Limited</title>
+  <meta name="description" content="GKCI Homes offers end-to-end design and project management — architectural planning, 2D/3D design, structural engineering, turnkey execution, and quality supervision across Chennai & Tamil Nadu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="design-pm.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="GKCI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">GKCI Homes</span>
+          <span class="logo-tagline">Private Limited</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="dropdown">
+          <a href="services.html" class="nav-link active">Services <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="services-construction.html">Construction Services</a></li>
+            <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+            <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+            <li><a href="services-design.html">Design & Project Management</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="projects.html" class="nav-link">Projects <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="projects-ongoing.html">Ongoing Projects</a></li>
+            <li><a href="projects-completed.html">Completed Projects</a></li>
+          </ul>
+        </li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="enquiry.html" class="btn-enquiry">Get Free Quote</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="dp-hero">
+    <div class="dp-hero-bg">
+      <img src="images/design-pm-hero.jpg" alt="Design & Project Management" class="dp-hero-img" />
+      <div class="dp-hero-overlay"></div>
+      <!-- Blueprint grid overlay -->
+      <div class="dp-blueprint-grid"></div>
+      <!-- Animated corner brackets -->
+      <div class="dp-corner dp-corner-tl"></div>
+      <div class="dp-corner dp-corner-tr"></div>
+      <div class="dp-corner dp-corner-bl"></div>
+      <div class="dp-corner dp-corner-br"></div>
+    </div>
+
+    <div class="container">
+      <div class="dp-hero-content">
+        <!-- <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="bc-sep">›</span>
+          <a href="services.html">Services</a>
+          <span class="bc-sep">›</span>
+          <span>Design & Project Management</span>
+        </div> -->
+        <div class="dp-hero-badge">
+          <span class="dp-badge-icon">📐</span>
+          <span>Design & Project Management</span>
+          <div class="dp-badge-line"></div>
+        </div>
+        <h1 class="dp-hero-title">
+          From Blueprint<br/>
+          to <span class="green-text">Brilliance</span> —<br/>
+          <span class="dp-title-sub">Every Detail Managed.</span>
+        </h1>
+        <p class="dp-hero-sub">We don't just build — we plan, design, engineer, and manage every phase of your project with precision. From the first sketch to the final nail, GKCI is your single point of accountability.</p>
+
+        <!-- Service quick-links -->
+        <div class="dp-quick-links">
+          <a href="#dp-architectural" class="dp-ql-item">
+            <span class="dpql-icon">🏛️</span>
+            <span>Architecture</span>
+          </a>
+          <a href="#dp-design" class="dp-ql-item">
+            <span class="dpql-icon">🖥️</span>
+            <span>2D & 3D Design</span>
+          </a>
+          <a href="#dp-structural" class="dp-ql-item">
+            <span class="dpql-icon">⚙️</span>
+            <span>Structural</span>
+          </a>
+          <a href="#dp-estimation" class="dp-ql-item">
+            <span class="dpql-icon">💰</span>
+            <span>Estimation</span>
+          </a>
+          <a href="#dp-turnkey" class="dp-ql-item">
+            <span class="dpql-icon">🔑</span>
+            <span>Turnkey</span>
+          </a>
+          <a href="#dp-supervision" class="dp-ql-item">
+            <span class="dpql-icon">🔍</span>
+            <span>Supervision</span>
+          </a>
+        </div>
+
+        <div class="dp-hero-actions">
+          <a href="enquiry.html" class="btn-primary">Start Your Project</a>
+          <a href="tel:+919841308772" class="btn-outline">📞 +91-9841308772</a>
+        </div>
+      </div>
+    </div>
+    <div class="dp-hero-bgtext">PLAN</div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="dp-stats-bar">
+    <div class="container">
+      <div class="dp-stats-row">
+        <div class="dp-stat reveal-up">
+          <span class="dp-stat-num" data-target="100">0</span><span class="dp-stat-unit">+</span>
+          <span class="dp-stat-label">Projects Managed</span>
+        </div>
+        <div class="dp-stat-div"></div>
+        <div class="dp-stat reveal-up" style="--delay:0.08s">
+          <span class="dp-stat-num" data-target="14">0</span><span class="dp-stat-unit">+</span>
+          <span class="dp-stat-label">Years Experience</span>
+        </div>
+        <div class="dp-stat-div"></div>
+        <div class="dp-stat reveal-up" style="--delay:0.16s">
+          <span class="dp-stat-num" data-target="200">0</span><span class="dp-stat-unit">K+</span>
+          <span class="dp-stat-label">Sq.Ft Delivered</span>
+        </div>
+        <div class="dp-stat-div"></div>
+        <div class="dp-stat reveal-up" style="--delay:0.24s">
+          <span class="dp-stat-num" data-target="100">0</span><span class="dp-stat-unit">%</span>
+          <span class="dp-stat-label">On-Time Delivery</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== INTRO ===== -->
+  <section class="dp-intro section-pad">
+    <div class="container">
+      <div class="dp-intro-grid">
+        <div class="dp-intro-text reveal-left">
+          <div class="section-label">Why It Matters</div>
+          <h2 class="section-title">The Foundation of Every <span class="green-text">Great Project</span></h2>
+          <p>Poor planning is the number one cause of construction cost overruns, delays, and disputes. At GKCI Homes, our design and project management service eliminates these risks — giving you a structured, transparent, and professionally managed project from day one.</p>
+          <p>Whether you need just an architectural plan, a full 3D visualisation, or a dedicated project manager for your construction — we bring the expertise, systems, and accountability to make your project a success.</p>
+          <div class="dp-intro-highlights">
+            <div class="dp-ih-item">
+              <div class="dp-ih-icon">📊</div>
+              <div>
+                <strong>Reduce Costs by 15–25%</strong>
+                <span>Proper planning and BOQ-based budgeting prevents wastage and surprises</span>
+              </div>
+            </div>
+            <div class="dp-ih-item">
+              <div class="dp-ih-icon">⏰</div>
+              <div>
+                <strong>Finish On Time, Every Time</strong>
+                <span>Milestone-based scheduling and daily site supervision ensure on-time delivery</span>
+              </div>
+            </div>
+            <div class="dp-ih-item">
+              <div class="dp-ih-icon">🛡️</div>
+              <div>
+                <strong>Single Point of Accountability</strong>
+                <span>One team, one contract — complete ownership of your project outcome</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dp-intro-visual reveal-right">
+          <div class="dp-blueprint-card">
+            <div class="dp-bp-header">
+              <div class="dp-bp-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="dp-bp-title">Project Dashboard</span>
+            </div>
+            <div class="dp-bp-content">
+              <div class="dp-bp-phase">
+                <span class="dp-bp-phase-label">Design & Planning</span>
+                <div class="dp-bp-bar"><div class="dp-bp-fill" style="width:100%"></div></div>
+                <span class="dp-bp-pct">100%</span>
+              </div>
+              <div class="dp-bp-phase">
+                <span class="dp-bp-phase-label">Estimation & BOQ</span>
+                <div class="dp-bp-bar"><div class="dp-bp-fill" style="width:100%"></div></div>
+                <span class="dp-bp-pct">100%</span>
+              </div>
+              <div class="dp-bp-phase">
+                <span class="dp-bp-phase-label">Foundation Works</span>
+                <div class="dp-bp-bar"><div class="dp-bp-fill" style="width:85%"></div></div>
+                <span class="dp-bp-pct">85%</span>
+              </div>
+              <div class="dp-bp-phase">
+                <span class="dp-bp-phase-label">Structural Works</span>
+                <div class="dp-bp-bar"><div class="dp-bp-fill" style="width:60%"></div></div>
+                <span class="dp-bp-pct">60%</span>
+              </div>
+              <div class="dp-bp-phase">
+                <span class="dp-bp-phase-label">Interior Works</span>
+                <div class="dp-bp-bar"><div class="dp-bp-fill" style="width:20%"></div></div>
+                <span class="dp-bp-pct">20%</span>
+              </div>
+              <div class="dp-bp-phase">
+                <span class="dp-bp-phase-label">Final Finishing</span>
+                <div class="dp-bp-bar"><div class="dp-bp-fill" style="width:0%"></div></div>
+                <span class="dp-bp-pct">0%</span>
+              </div>
+            </div>
+            <div class="dp-bp-footer">
+              <div class="dp-bp-status">
+                <span class="dp-bp-dot active"></span>
+                <span>On Track — 3 months to handover</span>
+              </div>
+            </div>
+          </div>
+          <div class="dp-intro-img-secondary">
+            <img src="images/design-planning.jpg" alt="Design Planning" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CORE SERVICES ===== -->
+  <section class="dp-services section-pad bg-dark" id="dp-services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label light">Our Expertise</div>
+        <h2 class="section-title light">Design & Management <span class="green-text">Services</span></h2>
+        <p class="section-desc light">Comprehensive design and project management capabilities under one roof</p>
+      </div>
+
+      <!-- 01 ARCHITECTURAL PLANNING -->
+      <div class="dp-service-row reveal-up" id="dp-architectural">
+        <div class="dp-sr-num">01</div>
+        <div class="dp-sr-content">
+          <div class="dp-sr-header">
+            <div class="dp-sr-icon">🏛️</div>
+            <div>
+              <h3>Architectural Planning</h3>
+              <p>Functional, beautiful, and code-compliant architectural designs for every project type</p>
+            </div>
+            <a href="enquiry.html" class="dp-sr-btn">Get Quote →</a>
+          </div>
+          <div class="dp-sr-body">
+            <div class="dp-sr-image reveal-left">
+              <img src="images/architectural-planning.jpg" alt="Architectural Planning" />
+            </div>
+            <div class="dp-sr-details reveal-right">
+              <p class="dp-sr-desc">Our licensed architects design buildings that are aesthetically compelling, structurally sound, and fully compliant with CMDA/DTCP regulations. From concept sketches to detailed working drawings — we handle every document your project needs.</p>
+              <div class="dp-sr-items">
+                <div class="dp-sr-item">
+                  <div class="dp-sri-icon">📋</div>
+                  <div>
+                    <h5>Site Analysis & Master Planning</h5>
+                    <p>Topography study, orientation analysis, zoning compliance, and optimal space utilisation planning for your plot.</p>
+                  </div>
+                </div>
+                <div class="dp-sr-item">
+                  <div class="dp-sri-icon">🏠</div>
+                  <div>
+                    <h5>Building Design & Floor Plans</h5>
+                    <p>Detailed floor plan layouts for residential, commercial, and industrial buildings with room scheduling and area statements.</p>
+                  </div>
+                </div>
+                <div class="dp-sr-item">
+                  <div class="dp-sri-icon">📄</div>
+                  <div>
+                    <h5>Permit & Approval Drawings</h5>
+                    <p>Complete drawing sets for CMDA/DTCP building plan approval, including site plan, floor plans, elevations, and sections.</p>
+                  </div>
+                </div>
+                <div class="dp-sr-item">
+                  <div class="dp-sri-icon">🏗️</div>
+                  <div>
+                    <h5>Working Drawings for Construction</h5>
+                    <p>Detailed construction drawings — GFC (Good For Construction) sets with dimensions, specifications, and material callouts.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dp-row-divider"></div>
+
+      <!-- 02 2D & 3D DESIGN -->
+      <div class="dp-service-row reveal-up" id="dp-design">
+        <div class="dp-sr-num">02</div>
+        <div class="dp-sr-content">
+          <div class="dp-sr-header">
+            <div class="dp-sr-icon">🖥️</div>
+            <div>
+              <h3>2D & 3D Design</h3>
+              <p>See your project in vivid detail before construction begins — no guesswork, no surprises</p>
+            </div>
+            <a href="enquiry.html" class="dp-sr-btn">Get Quote →</a>
+          </div>
+          <div class="dp-sr-body reverse">
+            <div class="dp-sr-details reveal-left">
+              <p class="dp-sr-desc">We use advanced design software to deliver detailed 2D drawings and photorealistic 3D renders that bring your project to life on screen before a single brick is laid — helping you make informed decisions with total confidence.</p>
+              <div class="dp-3d-showcase">
+                <div class="dp-3d-item">
+                  <div class="dp-3di-icon">📐</div>
+                  <h5>2D Floor Plans</h5>
+                  <p>Dimensioned floor plans, elevations, sections, and detail drawings in AutoCAD format.</p>
+                </div>
+                <div class="dp-3d-item">
+                  <div class="dp-3di-icon">🖼️</div>
+                  <h5>3D Exterior Renders</h5>
+                  <p>Photorealistic exterior views showing materials, colours, landscaping, and lighting conditions.</p>
+                </div>
+                <div class="dp-3d-item">
+                  <div class="dp-3di-icon">🛋️</div>
+                  <h5>3D Interior Renders</h5>
+                  <p>Detailed room-by-room interior visualisations with furniture, finishes, and lighting design.</p>
+                </div>
+                <div class="dp-3d-item">
+                  <div class="dp-3di-icon">🎥</div>
+                  <h5>Walkthrough Animation</h5>
+                  <p>3D walkthrough videos giving a complete virtual tour of your project before construction starts.</p>
+                </div>
+              </div>
+            </div>
+            <div class="dp-sr-image reveal-right">
+              <img src="images/3d-design.jpg" alt="3D Design Renders" />
+              <div class="dp-design-tag">Photorealistic 3D</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dp-row-divider"></div>
+
+      <!-- 03 STRUCTURAL DESIGN -->
+      <div class="dp-service-row reveal-up" id="dp-structural">
+        <div class="dp-sr-num">03</div>
+        <div class="dp-sr-content">
+          <div class="dp-sr-header">
+            <div class="dp-sr-icon">⚙️</div>
+            <div>
+              <h3>Structural Design</h3>
+              <p>Safe, code-compliant structural engineering for every type of building</p>
+            </div>
+            <a href="enquiry.html" class="dp-sr-btn">Get Quote →</a>
+          </div>
+          <div class="dp-sr-body">
+            <div class="dp-sr-image reveal-left">
+              <img src="images/structural-design.jpg" alt="Structural Design" />
+            </div>
+            <div class="dp-sr-details reveal-right">
+              <p class="dp-sr-desc">Our structural engineering team designs safe, efficient building structures that meet IS code requirements — providing the technical backbone for every GKCI construction project.</p>
+              <div class="dp-struct-grid">
+                <div class="dp-struct-item">
+                  <span class="dp-struct-icon">🏗️</span>
+                  <h5>RCC Structural Design</h5>
+                  <p>Column, beam, slab, and footing design for residential and commercial buildings with IS code compliance.</p>
+                </div>
+                <div class="dp-struct-item">
+                  <span class="dp-struct-icon">⚓</span>
+                  <h5>Foundation Design</h5>
+                  <p>Isolated, combined, raft, and pile foundation design based on soil investigation reports.</p>
+                </div>
+                <div class="dp-struct-item">
+                  <span class="dp-struct-icon">🔩</span>
+                  <h5>Steel Structure Design</h5>
+                  <p>Pre-engineered building (PEB) and structural steel design for industrial and commercial buildings.</p>
+                </div>
+                <div class="dp-struct-item">
+                  <span class="dp-struct-icon">📋</span>
+                  <h5>Structural Audit</h5>
+                  <p>Assessment of existing structures for safety, load capacity, and renovation feasibility.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dp-row-divider"></div>
+
+      <!-- 04 ESTIMATION & COST PLANNING -->
+      <div class="dp-service-row reveal-up" id="dp-estimation">
+        <div class="dp-sr-num">04</div>
+        <div class="dp-sr-content">
+          <div class="dp-sr-header">
+            <div class="dp-sr-icon">💰</div>
+            <div>
+              <h3>Project Estimation & Cost Planning</h3>
+              <p>Detailed, transparent cost planning that keeps your project on budget</p>
+            </div>
+            <a href="enquiry.html" class="dp-sr-btn">Get Quote →</a>
+          </div>
+          <div class="dp-sr-body reverse">
+            <div class="dp-sr-details reveal-left">
+              <p class="dp-sr-desc">Accurate cost estimation is the foundation of every successful project. We prepare detailed BOQ-based estimates that account for every material, labour cost, and contingency — giving you complete financial clarity before work begins.</p>
+              <div class="dp-estimation-items">
+                <div class="dp-est-item">
+                  <div class="dp-est-num">01</div>
+                  <div>
+                    <h5>Bill of Quantities (BOQ)</h5>
+                    <p>Itemised quantity take-offs for every work item — civil, finishing, MEP — with current market rates.</p>
+                  </div>
+                </div>
+                <div class="dp-est-item">
+                  <div class="dp-est-num">02</div>
+                  <div>
+                    <h5>Material Cost Planning</h5>
+                    <p>Grade-wise material specifications with cost alternatives at premium, standard, and budget levels.</p>
+                  </div>
+                </div>
+                <div class="dp-est-item">
+                  <div class="dp-est-num">03</div>
+                  <div>
+                    <h5>Project Cash Flow Planning</h5>
+                    <p>Month-wise fund requirement forecast aligned with project milestones and payment schedule.</p>
+                  </div>
+                </div>
+                <div class="dp-est-item">
+                  <div class="dp-est-num">04</div>
+                  <div>
+                    <h5>Value Engineering</h5>
+                    <p>Cost optimisation recommendations that maintain quality while reducing overall project cost.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="dp-sr-image reveal-right">
+              <img src="images/cost-estimation.jpg" alt="Cost Estimation" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dp-row-divider"></div>
+
+      <!-- 05 TURNKEY EXECUTION -->
+      <div class="dp-service-row reveal-up" id="dp-turnkey">
+        <div class="dp-sr-num">05</div>
+        <div class="dp-sr-content">
+          <div class="dp-sr-header">
+            <div class="dp-sr-icon">🔑</div>
+            <div>
+              <h3>Turnkey Project Execution</h3>
+              <p>Complete end-to-end project delivery — you hand us the brief, we hand you the keys</p>
+            </div>
+            <a href="enquiry.html" class="dp-sr-btn">Get Quote →</a>
+          </div>
+          <div class="dp-sr-body">
+            <div class="dp-sr-image reveal-left">
+              <img src="images/turnkey-execution.jpg" alt="Turnkey Execution" />
+              <div class="dp-turnkey-badge">
+                <span>🔑</span>
+                <span>End-to-End</span>
+              </div>
+            </div>
+            <div class="dp-sr-details reveal-right">
+              <p class="dp-sr-desc">Our turnkey service is the complete package — design, procurement, construction, interior fit-out, and handover managed by a single team. One contract, one point of contact, total peace of mind.</p>
+              <div class="dp-turnkey-flow">
+                <div class="dp-tk-step">
+                  <div class="dp-tk-dot">1</div>
+                  <div class="dp-tk-info">
+                    <h5>Design & Approval</h5>
+                    <p>Architecture, structural, and interior design + all permit approvals</p>
+                  </div>
+                </div>
+                <div class="dp-tk-step">
+                  <div class="dp-tk-dot">2</div>
+                  <div class="dp-tk-info">
+                    <h5>Material Procurement</h5>
+                    <p>Sourcing quality materials at best prices with full transparency on costs</p>
+                  </div>
+                </div>
+                <div class="dp-tk-step">
+                  <div class="dp-tk-dot">3</div>
+                  <div class="dp-tk-info">
+                    <h5>Construction & MEP</h5>
+                    <p>Civil, structural, electrical, plumbing, and HVAC works by skilled teams</p>
+                  </div>
+                </div>
+                <div class="dp-tk-step">
+                  <div class="dp-tk-dot">4</div>
+                  <div class="dp-tk-info">
+                    <h5>Interior Fit-Out</h5>
+                    <p>Complete interior work including carpentry, painting, flooring, and fixtures</p>
+                  </div>
+                </div>
+                <div class="dp-tk-step">
+                  <div class="dp-tk-dot">5</div>
+                  <div class="dp-tk-info">
+                    <h5>Final Handover</h5>
+                    <p>Punch list clearance, documentation, and keys handover with warranty</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dp-row-divider"></div>
+
+      <!-- 06 QUALITY CONTROL & SUPERVISION -->
+      <div class="dp-service-row reveal-up" id="dp-supervision">
+        <div class="dp-sr-num">06</div>
+        <div class="dp-sr-content">
+          <div class="dp-sr-header">
+            <div class="dp-sr-icon">🔍</div>
+            <div>
+              <h3>Quality Control & Site Supervision</h3>
+              <p>Professional oversight ensuring every aspect of your project meets our high standards</p>
+            </div>
+            <a href="enquiry.html" class="dp-sr-btn">Get Quote →</a>
+          </div>
+          <div class="dp-sr-body reverse">
+            <div class="dp-sr-details reveal-left">
+              <p class="dp-sr-desc">Our quality control system is built into every stage of the project — not just at the end. Daily site supervision, material testing, and stage-wise quality checks ensure nothing substandard ever makes it into your building.</p>
+              <div class="dp-qc-grid">
+                <div class="dp-qc-item">
+                  <div class="dp-qc-icon">✅</div>
+                  <h5>Stage-Wise Inspections</h5>
+                  <p>Formal quality checks at foundation, RCC, brickwork, plastering, waterproofing, and finishing stages.</p>
+                </div>
+                <div class="dp-qc-item">
+                  <div class="dp-qc-icon">🧪</div>
+                  <h5>Material Testing</h5>
+                  <p>Cement, steel, concrete cube, and soil tests from approved labs ensuring material quality compliance.</p>
+                </div>
+                <div class="dp-qc-item">
+                  <div class="dp-qc-icon">📋</div>
+                  <h5>Daily Progress Reports</h5>
+                  <p>WhatsApp/email daily reports with photos, manpower count, work done, and next-day plan.</p>
+                </div>
+                <div class="dp-qc-item">
+                  <div class="dp-qc-icon">👷</div>
+                  <h5>Dedicated Site Engineer</h5>
+                  <p>A qualified site engineer present daily — coordinating subcontractors and resolving field issues immediately.</p>
+                </div>
+              </div>
+            </div>
+            <div class="dp-sr-image reveal-right">
+              <img src="images/quality-control.jpg" alt="Quality Control" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROJECT MANAGEMENT TOOLS ===== -->
+  <section class="dp-tools section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">How We Manage</div>
+        <h2 class="section-title">Professional <span class="green-text">Project Management</span></h2>
+        <p class="section-desc">We use structured systems and tools to deliver every project on time, on budget, and on quality</p>
+      </div>
+      <div class="dp-tools-grid">
+        <div class="dp-tool-card reveal-up" style="--delay:0.05s">
+          <div class="dptc-icon">📅</div>
+          <h4>Gantt Chart Scheduling</h4>
+          <p>Every project has a detailed week-by-week Gantt chart tracking all activities, dependencies, and milestones from start to handover.</p>
+        </div>
+        <div class="dp-tool-card reveal-up" style="--delay:0.1s">
+          <div class="dptc-icon">📊</div>
+          <h4>Progress Tracking</h4>
+          <p>Regular progress meetings and reports tracking completion percentage vs plan — with corrective actions for any delays.</p>
+        </div>
+        <div class="dp-tool-card reveal-up" style="--delay:0.15s">
+          <div class="dptc-icon">💬</div>
+          <h4>Client Communication</h4>
+          <p>Dedicated WhatsApp group per project for daily photo updates, issue flags, and quick decision-making with the client.</p>
+        </div>
+        <div class="dp-tool-card reveal-up" style="--delay:0.2s">
+          <div class="dptc-icon">💰</div>
+          <h4>Cost Control</h4>
+          <p>Monthly actual-vs-budget cost statements keeping full transparency on expenditure and remaining project budget.</p>
+        </div>
+        <div class="dp-tool-card reveal-up" style="--delay:0.25s">
+          <div class="dptc-icon">📦</div>
+          <h4>Material Management</h4>
+          <p>Procurement scheduling, delivery coordination, and site material register ensuring right materials arrive at the right time.</p>
+        </div>
+        <div class="dp-tool-card reveal-up" style="--delay:0.3s">
+          <div class="dptc-icon">🔧</div>
+          <h4>Punch List & Snag Management</h4>
+          <p>Systematic end-of-project punch list tracking all snags with responsible party, due date, and completion sign-off.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VENDOR SECTION 1: VENDOR NETWORK ===== -->
+  <section class="dp-vendors section-pad bg-dark" id="dp-vendors">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label light">Our Ecosystem</div>
+        <h2 class="section-title light">Trusted Vendor & Contractor <span class="green-text">Network</span></h2>
+        <p class="section-desc light">Behind every successful GKCI project is a vetted network of material suppliers, sub-contractors, and technical partners who share our commitment to quality</p>
+      </div>
+
+      <!-- Vendor category cards -->
+      <div class="dp-vendor-cats">
+        <div class="dp-vc-card reveal-up" style="--delay:0.05s">
+          <div class="dp-vc-icon">🧱</div>
+          <h4>Material Suppliers</h4>
+          <p>Grade-A certified suppliers for cement, steel, bricks, tiles, glass, aluminium, and all finishing materials.</p>
+          <div class="dp-vc-tags">
+            <span>Cement & Concrete</span>
+            <span>TMT Steel Bars</span>
+            <span>Tiles & Flooring</span>
+            <span>Glass & Aluminium</span>
+            <span>Paint & Coatings</span>
+            <span>Waterproofing Systems</span>
+          </div>
+          <div class="dp-vc-count">
+            <span class="dp-vc-num">20+</span>
+            <span>Verified Suppliers</span>
+          </div>
+        </div>
+
+        <div class="dp-vc-card reveal-up" style="--delay:0.1s">
+          <div class="dp-vc-icon">👷</div>
+          <h4>Skilled Sub-Contractors</h4>
+          <p>Verified sub-contractor teams for specialised civil, MEP, carpentry, and finishing works with proven track records.</p>
+          <div class="dp-vc-tags">
+            <span>Civil & Masonry</span>
+            <span>Electrical Works</span>
+            <span>Plumbing & Sanitary</span>
+            <span>False Ceiling</span>
+            <span>Carpentry & Joinery</span>
+            <span>Painting & Finishing</span>
+          </div>
+          <div class="dp-vc-count">
+            <span class="dp-vc-num">15+</span>
+            <span>Contractor Teams</span>
+          </div>
+        </div>
+
+        <div class="dp-vc-card reveal-up" style="--delay:0.15s">
+          <div class="dp-vc-icon">🏠</div>
+          <h4>Interior Vendors</h4>
+          <p>Premium interior product vendors for modular furniture, fixtures, lighting, and all interior finish materials.</p>
+          <div class="dp-vc-tags">
+            <span>Modular Kitchen</span>
+            <span>Wardrobes & Storage</span>
+            <span>Lighting Solutions</span>
+            <span>Curtains & Blinds</span>
+            <span>Furniture & Decor</span>
+            <span>Sanitary Ware</span>
+          </div>
+          <div class="dp-vc-count">
+            <span class="dp-vc-num">12+</span>
+            <span>Interior Vendors</span>
+          </div>
+        </div>
+
+        <div class="dp-vc-card reveal-up" style="--delay:0.2s">
+          <div class="dp-vc-icon">⚙️</div>
+          <h4>Technical Consultants</h4>
+          <p>Expert technical partners for structural engineering, MEP design, soil investigation, and safety systems.</p>
+          <div class="dp-vc-tags">
+            <span>Structural Engineers</span>
+            <span>MEP Consultants</span>
+            <span>Soil Investigators</span>
+            <span>Safety Systems</span>
+            <span>HVAC Partners</span>
+            <span>Lift Vendors</span>
+          </div>
+          <div class="dp-vc-count">
+            <span class="dp-vc-num">10+</span>
+            <span>Technical Partners</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vendor vetting process -->
+      <div class="dp-vendor-vetting reveal-up">
+        <div class="dp-vv-header">
+          <h3>Our Vendor Vetting Process</h3>
+          <p>We don't work with just anyone. Every vendor and contractor in our network goes through a rigorous vetting process before they work on any GKCI project.</p>
+        </div>
+        <div class="dp-vv-steps">
+          <div class="dp-vv-step">
+            <div class="dp-vvs-num">01</div>
+            <div class="dp-vvs-icon">📄</div>
+            <h5>Document Verification</h5>
+            <p>GST, PAN, contractor licence, and insurance documents verified before empanelment.</p>
+          </div>
+          <div class="dp-vv-arrow">→</div>
+          <div class="dp-vv-step">
+            <div class="dp-vvs-num">02</div>
+            <div class="dp-vvs-icon">🔍</div>
+            <h5>Reference Checks</h5>
+            <p>Past project references verified with previous clients for quality and delivery track record.</p>
+          </div>
+          <div class="dp-vv-arrow">→</div>
+          <div class="dp-vv-step">
+            <div class="dp-vvs-num">03</div>
+            <div class="dp-vvs-icon">🧪</div>
+            <h5>Material Sample Testing</h5>
+            <p>Material samples tested in certified labs before supplier empanelment to our approved list.</p>
+          </div>
+          <div class="dp-vv-arrow">→</div>
+          <div class="dp-vv-step">
+            <div class="dp-vvs-num">04</div>
+            <div class="dp-vvs-icon">✅</div>
+            <h5>Trial Project</h5>
+            <p>New vendors/contractors execute a supervised trial scope before being added to our preferred list.</p>
+          </div>
+          <div class="dp-vv-arrow">→</div>
+          <div class="dp-vv-step">
+            <div class="dp-vvs-num">05</div>
+            <div class="dp-vvs-icon">🔄</div>
+            <h5>Ongoing Performance Review</h5>
+            <p>Regular performance evaluation on quality, safety, timeliness, and communication standards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VENDOR SECTION 2: B2B PARTNERSHIP CTA ===== -->
+  <section class="dp-vendor-partner section-pad" id="dp-partner">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Work With Us</div>
+        <h2 class="section-title">Join the GKCI <span class="green-text">Partner Network</span></h2>
+        <p class="section-desc">Are you a contractor, vendor, engineer, or supplier? Partner with GKCI Homes for steady project work and long-term business growth across Tamil Nadu</p>
+      </div>
+
+      <!-- Partner type cards -->
+      <div class="dp-partner-types reveal-up">
+        <div class="dp-pt-card" style="--delay:0.05s">
+          <div class="dp-pt-icon">🏗️</div>
+          <h4>Civil Contractors</h4>
+          <p>Skilled masonry, RCC, and civil works contractors for residential, commercial, and industrial projects.</p>
+          <ul class="dp-pt-list">
+            <li>Regular project allocation</li>
+            <li>Timely payments</li>
+            <li>Long-term partnership</li>
+          </ul>
+        </div>
+        <div class="dp-pt-card" style="--delay:0.1s">
+          <div class="dp-pt-icon">⚡</div>
+          <h4>MEP Contractors</h4>
+          <p>Electrical, plumbing, HVAC, and fire safety contractors for all project scales.</p>
+          <ul class="dp-pt-list">
+            <li>Ongoing MEP packages</li>
+            <li>Transparent scope agreements</li>
+            <li>Professional work environment</li>
+          </ul>
+        </div>
+        <div class="dp-pt-card" style="--delay:0.15s">
+          <div class="dp-pt-icon">🧱</div>
+          <h4>Material Suppliers</h4>
+          <p>Cement, steel, tiles, flooring, and finishing material suppliers with consistent quality and supply.</p>
+          <ul class="dp-pt-list">
+            <li>Volume-based business</li>
+            <li>30-day payment cycles</li>
+            <li>Multi-project supply</li>
+          </ul>
+        </div>
+        <div class="dp-pt-card" style="--delay:0.2s">
+          <div class="dp-pt-icon">🎨</div>
+          <h4>Interior Contractors</h4>
+          <p>Carpentry, false ceiling, painting, flooring, and fit-out contractors for interior projects.</p>
+          <ul class="dp-pt-list">
+            <li>Interior project pipeline</li>
+            <li>Design-led work quality</li>
+            <li>Premium client projects</li>
+          </ul>
+        </div>
+        <div class="dp-pt-card" style="--delay:0.25s">
+          <div class="dp-pt-icon">📐</div>
+          <h4>Design Consultants</h4>
+          <p>Architects, structural engineers, MEP designers, and interior designers for project-based collaboration.</p>
+          <ul class="dp-pt-list">
+            <li>Flexible collaboration model</li>
+            <li>Diverse project types</li>
+            <li>Professional credit given</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- B2B CTA Banner -->
+      <div class="dp-b2b-banner reveal-up">
+        <div class="dp-b2b-left">
+          <div class="dp-b2b-badge">🤝 B2B Partnership Opportunity</div>
+          <h3>Ready to Partner with GKCI Homes?</h3>
+          <p>We're actively expanding our vendor and contractor network across Tamil Nadu. If you're a quality-focused professional or business looking for consistent project work with fair, timely payments — we'd love to connect.</p>
+          <div class="dp-b2b-benefits">
+            <div class="dp-b2b-benefit">
+              <span class="dp-b2b-dot"></span>
+              <span>Consistent project pipeline — no dry spells</span>
+            </div>
+            <div class="dp-b2b-benefit">
+              <span class="dp-b2b-dot"></span>
+              <span>Milestone-based timely payments — no chasing</span>
+            </div>
+            <div class="dp-b2b-benefit">
+              <span class="dp-b2b-dot"></span>
+              <span>Formal, transparent work agreements</span>
+            </div>
+            <div class="dp-b2b-benefit">
+              <span class="dp-b2b-dot"></span>
+              <span>Work on premium residential & commercial projects</span>
+            </div>
+            <div class="dp-b2b-benefit">
+              <span class="dp-b2b-dot"></span>
+              <span>Long-term relationship, not one-off deals</span>
+            </div>
+          </div>
+          <div class="dp-b2b-actions">
+            <a href="contact.html" class="btn-primary">Register as Partner</a>
+            <a href="https://wa.me/919841308772?text=Hello! I'm interested in partnering with GKCI Homes as a contractor/vendor." target="_blank" class="dp-b2b-wa">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+        <div class="dp-b2b-right">
+          <img src="images/b2b-partner.jpg" alt="B2B Partnership" />
+          <div class="dp-b2b-stats">
+            <div class="dp-b2b-stat">
+              <span class="dp-b2bs-num">50+</span>
+              <span>Active Partners</span>
+            </div>
+            <div class="dp-b2b-stat-div"></div>
+            <div class="dp-b2b-stat">
+              <span class="dp-b2bs-num">100+</span>
+              <span>Projects Together</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="dp-faq section-pad bg-green-light">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Common Questions</div>
+        <h2 class="section-title">Design & PM <span class="green-text">FAQs</span></h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item reveal-up" style="--delay:0.05s">
+          <button class="faq-q">Can you manage my project if I already have my own architect?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes. We can provide project management and site supervision services independently — working alongside your existing architect's drawings. We take ownership of execution, quality, and timeline management.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.08s">
+          <button class="faq-q">What does a turnkey project include exactly?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>A GKCI turnkey project covers everything from design and permits, to construction, interior fit-out, MEP, landscaping, and final handover. One contract, one team, one point of accountability — you simply walk into a ready space.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.11s">
+          <button class="faq-q">How do you charge for project management services?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Project management is typically charged as a percentage of project cost (3–8% depending on scope and involvement level) or as a fixed monthly fee for supervision-only contracts. We discuss the right model for your project in the initial consultation.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.14s">
+          <button class="faq-q">Do you provide 3D design as a standalone service?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — we offer 2D drawings and 3D renders as standalone services. Pricing depends on project size and number of views required. Most clients use our 3D service before finalising their design to avoid costly changes during construction.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.17s">
+          <button class="faq-q">How do I join the GKCI vendor / contractor network?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Visit our Contact page or WhatsApp us at +91-9841308772 expressing your interest. Share your company profile, past project portfolio, and relevant certificates. Our team will review and schedule a meeting for empanelment discussion.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.2s">
+          <button class="faq-q">Do you help with CMDA / DTCP building plan approval?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes. Our architectural team prepares all drawings required for CMDA/DTCP building plan approval and assists with the complete submission process. We have experience with approvals across Chennai and surrounding districts.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content reveal-up">
+        <h2>Ready to <span class="green-text">Plan Your Project?</span></h2>
+        <p>Get a free design consultation and project management proposal from our expert team.</p>
+        <div class="cta-btns">
+          <a href="enquiry.html" class="btn-primary-light">Start Your Project</a>
+          <a href="tel:+919841308772" class="btn-outline-light">📞 +91-9841308772</a>
+        </div>
+        <div class="cta-contact-info">
+          <span>📧 chakravarthy64@gmail.com</span>
+          <span>📍 22/12, 1st Cross Street, Shastri Nagar, Adyar, Chennai-600020</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="GKCI Logo" />
+              <div><span class="footer-logo-name">GKCI Homes</span><span class="footer-logo-sub">Private Limited</span></div>
+            </div>
+            <p>Building Dreams, Creating Spaces, Delivering Excellence. Your trusted partner for construction, interiors & renovation since 2010.</p>
+            <div class="footer-socials">
+              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+              <a href="tel:+919841308772" class="social-btn call" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Design & PM Services</h4>
+            <ul class="footer-links">
+              <li><a href="#dp-architectural">Architectural Planning</a></li>
+              <li><a href="#dp-design">2D & 3D Design</a></li>
+              <li><a href="#dp-structural">Structural Design</a></li>
+              <li><a href="#dp-estimation">Cost Estimation</a></li>
+              <li><a href="#dp-turnkey">Turnkey Execution</a></li>
+              <li><a href="#dp-supervision">Quality Control</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Other Services</h4>
+            <ul class="footer-links">
+              <li><a href="services-construction.html">Construction Services</a></li>
+              <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+              <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+              <li><span class="fc-icon">📞</span><a href="tel:+919841308772">+91-9841308772</a></li>
+              <li><span class="fc-icon">📧</span><a href="mailto:chakravarthy64@gmail.com">chakravarthy64@gmail.com</a></li>
+              <li><span class="fc-icon">📍</span><span>22/12, 1st Cross Street, Shastri Nagar, Adyar, Chennai-600020</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 GKCI Homes Private Limited. All Rights Reserved.</p>
+        <p>Formerly known as <em>GK Construction and Interiors</em> | Designed with ❤️ in Chennai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <a href="https://wa.me/919841308772?text=Hello! I'm interested in Design & Project Management services." target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+    <a href="tel:+919841308772" class="float-btn call-btn" data-tooltip="Call Us Now"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+    <a href="https://instagram.com" target="_blank" class="float-btn insta-btn" data-tooltip="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+    <a href="enquiry.html" class="float-btn enquiry-btn" data-tooltip="Quick Enquiry"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg></a>
+  </div>
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+  <script src="design-pm.js"></script>
+</body>
+</html>

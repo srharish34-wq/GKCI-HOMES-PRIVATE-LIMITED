@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | GKCI Homes Private Limited</title>
+  <meta name="description" content="Contact GKCI Homes Private Limited — call, email, or visit us at our Adyar, Chennai office. Get a free consultation for your construction, interior or renovation project." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="GKCI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">GKCI Homes</span>
+          <span class="logo-tagline">Private Limited</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="dropdown">
+          <a href="services.html" class="nav-link">Services <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="services-construction.html">Construction Services</a></li>
+            <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+            <li><a href="services-renovation.html"> Renovation & Remodeling</a></li>
+            <li><a href="services-design.html"> Design & Project Management</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="projects.html" class="nav-link">Projects <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="projects-ongoing.html"> Ongoing Projects</a></li>
+            <li><a href="projects-completed.html">Completed Projects</a></li>
+          </ul>
+        </li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="enquiry.html" class="btn-enquiry">Get Free Quote</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="ct-hero">
+    <div class="ct-hero-bg">
+      <img src="images/contact-hero.jpg" alt="GKCI Homes office" class="ct-hero-img" />
+      <div class="ct-hero-overlay"></div>
+      <div class="ct-hero-grid"></div>
+      <!-- Animated corner brackets -->
+      <div class="ct-corner ct-tl"></div>
+      <div class="ct-corner ct-tr"></div>
+      <div class="ct-corner ct-bl"></div>
+      <div class="ct-corner ct-br"></div>
+    </div>
+    <div class="container">
+      <div class="ct-hero-inner">
+        <div class="ct-breadcrumb">
+          <a href="index.html">Home</a><span>›</span><span>Contact Us</span>
+        </div>
+        <div class="ct-hero-badge">
+          <span class="ct-badge-dot"></span> We're Ready to Help
+        </div>
+        <h1 class="ct-hero-title">
+          Let's Build Something<br/>
+          <span class="green-text">Great Together</span>
+        </h1>
+        <p class="ct-hero-sub">Reach out for a free consultation, project estimate, or just a conversation about your dream space. Our team responds within 24 hours.</p>
+        <!-- Quick contact chips -->
+        <div class="ct-quick-chips">
+          <a href="tel:+919841308772" class="ct-chip phone">
+            <span class="ctc-icon">📞</span>
+            <div><span class="ctc-small">Call Us Now</span><span class="ctc-val">+91-9841308772</span></div>
+          </a>
+          <a href="https://wa.me/919841308772" target="_blank" class="ct-chip wa">
+            <span class="ctc-icon">💬</span>
+            <div><span class="ctc-small">WhatsApp</span><span class="ctc-val">Chat Instantly</span></div>
+          </a>
+          <a href="mailto:chakravarthy64@gmail.com" class="ct-chip mail">
+            <span class="ctc-icon">📧</span>
+            <div><span class="ctc-small">Email Us</span><span class="ctc-val">chakravarthy64@gmail.com</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="ct-hero-bgtext">TALK</div>
+  </section>
+
+  <!-- ===== MAIN CONTACT SECTION ===== -->
+  <section class="ct-main section-pad">
+    <div class="container">
+      <div class="ct-main-grid">
+
+        <!-- LEFT: CONTACT FORM -->
+        <div class="ct-form-side reveal-left">
+          <div class="ct-form-header">
+            <div class="section-label">Send a Message</div>
+            <h2 class="ct-form-title">Get in <span class="green-text">Touch</span></h2>
+            <p>Fill in your details and we'll get back to you within 24 hours with a personalised response.</p>
+          </div>
+
+          <form class="ct-form" id="ctForm" novalidate>
+            <div class="ct-form-row">
+              <div class="ct-field">
+                <label for="ct-name">Full Name <span class="ct-req">*</span></label>
+                <div class="ct-input-wrap">
+                  <span class="ct-input-icon">👤</span>
+                  <input type="text" id="ct-name" name="name" placeholder="Your full name" required />
+                </div>
+                <span class="ct-error" id="err-name">Please enter your name</span>
+              </div>
+              <div class="ct-field">
+                <label for="ct-phone">Phone Number <span class="ct-req">*</span></label>
+                <div class="ct-input-wrap">
+                  <span class="ct-input-icon">📞</span>
+                  <input type="tel" id="ct-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+                </div>
+                <span class="ct-error" id="err-phone">Please enter a valid phone number</span>
+              </div>
+            </div>
+
+            <div class="ct-form-row">
+              <div class="ct-field">
+                <label for="ct-email">Email Address</label>
+                <div class="ct-input-wrap">
+                  <span class="ct-input-icon">📧</span>
+                  <input type="email" id="ct-email" name="email" placeholder="your@email.com" />
+                </div>
+                <span class="ct-error" id="err-email">Please enter a valid email</span>
+              </div>
+              <div class="ct-field">
+                <label for="ct-city">City / Location</label>
+                <div class="ct-input-wrap">
+                  <span class="ct-input-icon">📍</span>
+                  <input type="text" id="ct-city" name="city" placeholder="Chennai, Tamil Nadu" />
+                </div>
+              </div>
+            </div>
+
+            <div class="ct-field">
+              <label for="ct-service">Service Interested In <span class="ct-req">*</span></label>
+              <div class="ct-input-wrap ct-select-wrap">
+                <span class="ct-input-icon">🏗️</span>
+                <select id="ct-service" name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="construction">Construction Services</option>
+                  <option value="interior">Interior Design & Fit-Out</option>
+                  <option value="renovation">Renovation & Remodeling</option>
+                  <option value="design-pm">Design & Project Management</option>
+                  <option value="turnkey">Turnkey Project</option>
+                  <option value="vendor">Vendor / Contractor Partnership</option>
+                  <option value="other">Other / General Enquiry</option>
+                </select>
+                <span class="ct-select-arrow">▾</span>
+              </div>
+              <span class="ct-error" id="err-service">Please select a service</span>
+            </div>
+
+            <div class="ct-field">
+              <label for="ct-budget">Approximate Budget</label>
+              <div class="ct-input-wrap ct-select-wrap">
+                <span class="ct-input-icon">💰</span>
+                <select id="ct-budget" name="budget">
+                  <option value="" disabled selected>Select budget range</option>
+                  <option>Below ₹5 Lakhs</option>
+                  <option>₹5 – 15 Lakhs</option>
+                  <option>₹15 – 30 Lakhs</option>
+                  <option>₹30 – 60 Lakhs</option>
+                  <option>₹60 Lakhs – 1 Crore</option>
+                  <option>Above ₹1 Crore</option>
+                </select>
+                <span class="ct-select-arrow">▾</span>
+              </div>
+            </div>
+
+            <div class="ct-field">
+              <label for="ct-message">Your Message <span class="ct-req">*</span></label>
+              <div class="ct-input-wrap ct-textarea-wrap">
+                <span class="ct-input-icon ct-ta-icon">💬</span>
+                <textarea id="ct-message" name="message" rows="5"
+                  placeholder="Briefly describe your project — location, size, timeline, and any specific requirements..." required></textarea>
+              </div>
+              <span class="ct-error" id="err-message">Please enter a message</span>
+            </div>
+
+            <!-- How did you hear -->
+            <div class="ct-field">
+              <label>How did you hear about us?</label>
+              <div class="ct-radio-group">
+                <label class="ct-radio"><input type="radio" name="source" value="google" /><span>Google</span></label>
+                <label class="ct-radio"><input type="radio" name="source" value="referral" /><span>Referral</span></label>
+                <label class="ct-radio"><input type="radio" name="source" value="instagram" /><span>Instagram</span></label>
+                <label class="ct-radio"><input type="radio" name="source" value="whatsapp" /><span>WhatsApp</span></label>
+                <label class="ct-radio"><input type="radio" name="source" value="other" /><span>Other</span></label>
+              </div>
+            </div>
+
+            <button type="submit" class="ct-submit-btn" id="ctSubmitBtn">
+              <span class="ct-btn-text">Send Message</span>
+              <span class="ct-btn-icon">→</span>
+              <span class="ct-btn-loader" id="ctLoader"></span>
+            </button>
+
+            <!-- Success message -->
+            <div class="ct-success" id="ctSuccess">
+              <span class="ct-success-icon">✅</span>
+              <div>
+                <strong>Message Sent Successfully!</strong>
+                <p>Thank you! Our team will contact you within 24 hours.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- RIGHT: CONTACT INFO -->
+        <div class="ct-info-side reveal-right">
+
+          <!-- Info cards -->
+          <div class="ct-info-cards">
+            <div class="ct-info-card">
+              <div class="ct-ic-icon">📞</div>
+              <div class="ct-ic-content">
+                <h4>Phone</h4>
+                <a href="tel:+919841308772">+91-9841308772</a>
+                <span>Mon–Sat, 9 AM – 7 PM</span>
+              </div>
+            </div>
+            <div class="ct-info-card">
+              <div class="ct-ic-icon">📧</div>
+              <div class="ct-ic-content">
+                <h4>Email</h4>
+                <a href="mailto:chakravarthy64@gmail.com">chakravarthy64@gmail.com</a>
+                <span>We reply within 24 hours</span>
+              </div>
+            </div>
+            <div class="ct-info-card">
+              <div class="ct-ic-icon">🌐</div>
+              <div class="ct-ic-content">
+                <h4>Website</h4>
+                <a href="http://www.gkcivilconstruction.com" target="_blank">www.gkcivilconstruction.com</a>
+                <span>Visit for more information</span>
+              </div>
+            </div>
+            <div class="ct-info-card">
+              <div class="ct-ic-icon">📍</div>
+              <div class="ct-ic-content">
+                <h4>Office Address</h4>
+                <p>22/12, 1st Cross Street,<br/>Shastri Nagar, Adyar,<br/>Chennai – 600020</p>
+                <a href="https://maps.google.com/?q=Shastri+Nagar+Adyar+Chennai" target="_blank" class="ct-dir-link">Get Directions →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Office hours -->
+          <div class="ct-hours-card">
+            <div class="ct-hours-header">
+              <span class="ct-hours-icon">🕐</span>
+              <h4>Office Hours</h4>
+            </div>
+            <div class="ct-hours-list">
+              <div class="ct-hour-row">
+                <span>Monday – Friday</span>
+                <span class="ct-open">9:00 AM – 7:00 PM</span>
+              </div>
+              <div class="ct-hour-row">
+                <span>Saturday</span>
+                <span class="ct-open">9:00 AM – 5:00 PM</span>
+              </div>
+              <div class="ct-hour-row">
+                <span>Sunday</span>
+                <span class="ct-closed">By Appointment Only</span>
+              </div>
+            </div>
+            <div class="ct-hours-note">
+              <span>💬</span>
+              WhatsApp available 24/7 for urgent queries
+            </div>
+          </div>
+
+          <!-- Social channels -->
+          <div class="ct-social-card">
+            <h4>Follow & Connect</h4>
+            <div class="ct-socials">
+              <a href="https://wa.me/919841308772" target="_blank" class="ct-social-item wa">
+                <div class="ct-si-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm.029 21.818c-1.842 0-3.554-.497-5.038-1.362l-.361-.215-3.738.885.933-3.619-.235-.375A9.759 9.759 0 0 1 2.27 12.03C2.27 6.765 6.764 2.27 12.029 2.27c2.56 0 4.963.997 6.773 2.808a9.528 9.528 0 0 1 2.8 6.774c0 5.265-4.494 9.759-9.573 9.966z"/></svg>
+                </div>
+                <div><strong>WhatsApp</strong><span>Chat instantly</span></div>
+              </a>
+              <a href="https://instagram.com" target="_blank" class="ct-social-item insta">
+                <div class="ct-si-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                </div>
+                <div><strong>Instagram</strong><span>See our projects</span></div>
+              </a>
+              <a href="https://youtube.com" target="_blank" class="ct-social-item yt">
+                <div class="ct-si-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+                </div>
+                <div><strong>YouTube</strong><span>Project walkthroughs</span></div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP SECTION ===== -->
+  <section class="ct-map-section">
+    <div class="ct-map-header">
+      <div class="container">
+        <div class="ct-map-header-inner">
+          <div>
+            <div class="section-label light">Find Us</div>
+            <h2 class="ct-map-title">Visit Our <span class="green-text">Office</span></h2>
+          </div>
+          <a href="https://maps.google.com/?q=Shastri+Nagar+Adyar+Chennai" target="_blank" class="ct-directions-btn">
+            <span>🗺️</span> Get Directions
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="ct-map-wrap">
+      <!-- Google Map Embed -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.2134!2d80.2574!3d13.0012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267c1cb0b527f%3A0x1234567890!2sShastri%20Nagar%2C%20Adyar%2C%20Chennai%2C%20Tamil%20Nadu%20600020!5e0!3m2!1sen!2sin!4v1234567890"
+        width="100%" height="460" style="border:0;" allowfullscreen=""
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="GKCI Homes Office Location"
+        class="ct-map-iframe">
+      </iframe>
+      <!-- Map overlay card -->
+      <div class="ct-map-card">
+        <div class="ct-mc-logo">
+          <img src="images/logo.png" alt="GKCI Logo" />
+        </div>
+        <h4>GKCI Homes Private Limited</h4>
+        <p>22/12, 1st Cross Street,<br/>Shastri Nagar, Adyar,<br/>Chennai – 600020</p>
+        <a href="tel:+919841308772" class="ct-mc-call">📞 +91-9841308772</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="ct-faq section-pad bg-green-light">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Quick Answers</div>
+        <h2 class="section-title">Before You <span class="green-text">Contact Us</span></h2>
+        <p class="section-desc">Common questions our clients ask before reaching out</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item reveal-up" style="--delay:0.05s">
+          <button class="faq-q">Do you offer free consultations?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes! We offer a completely free initial consultation — either at our office or at your site. We assess your requirements, discuss your vision, and provide a preliminary estimate at no cost and no obligation.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.08s">
+          <button class="faq-q">How quickly will you respond to my message?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We aim to respond to all enquiries within 24 hours on working days. For urgent queries, calling or WhatsApping us at +91-9841308772 is the fastest way to reach us — we're available Mon–Sat, 9 AM – 7 PM.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.11s">
+          <button class="faq-q">Do you serve locations outside Chennai?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — while our base is in Chennai, we undertake projects across Tamil Nadu. Please mention your location in your message and we'll confirm serviceability and visit feasibility for your project.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.14s">
+          <button class="faq-q">Can I visit your show unit or completed projects?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Absolutely. We invite you to explore our show unit and visit select completed projects with prior arrangement. Contact us to schedule a visit — seeing our work firsthand is the best way to understand our quality.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.17s">
+          <button class="faq-q">How do I register as a vendor or contractor?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Use the contact form above, select "Vendor / Contractor Partnership" as your service interest, and describe your trade/service in the message. Our team will review your profile and get in touch to discuss empanelment.</p></div>
+        </div>
+        <div class="faq-item reveal-up" style="--delay:0.2s">
+          <button class="faq-q">What information should I have ready before calling?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>It helps to have a rough idea of your project type (construction/interior/renovation), location, approximate size (sq.ft or rooms), and your budget range. Even if you're unsure, our team will guide you through the details in the consultation.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="GKCI Logo" />
+              <div><span class="footer-logo-name">GKCI Homes</span><span class="footer-logo-sub">Private Limited</span></div>
+            </div>
+            <p>Building Dreams, Creating Spaces, Delivering Excellence. Your trusted partner for construction, interiors & renovation since 2010.</p>
+            <div class="footer-socials">
+              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+              <a href="tel:+919841308772" class="social-btn call" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="projects-completed.html">Completed Projects</a></li>
+              <li><a href="career.html">Career</a></li>
+              <li><a href="enquiry.html">Get Free Quote</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul class="footer-links">
+              <li><a href="services-construction.html">Construction Services</a></li>
+              <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+              <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+              <li><a href="services-design.html">Design & Project Mgmt</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+              <li><span class="fc-icon">📞</span><a href="tel:+919841308772">+91-9841308772</a></li>
+              <li><span class="fc-icon">📧</span><a href="mailto:chakravarthy64@gmail.com">chakravarthy64@gmail.com</a></li>
+              <li><span class="fc-icon">📍</span><span>22/12, 1st Cross Street,<br/>Shastri Nagar, Adyar,<br/>Chennai - 600020</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 GKCI Homes Private Limited. All Rights Reserved.</p>
+        <p>Formerly known as <em>GK Construction and Interiors</em> | Designed with ❤️ in Chennai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <a href="https://wa.me/919841308772?text=Hello! I'd like to get in touch with GKCI Homes." target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+    <a href="tel:+919841308772" class="float-btn call-btn" data-tooltip="Call Us Now"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+    <a href="https://instagram.com" target="_blank" class="float-btn insta-btn" data-tooltip="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+    <a href="enquiry.html" class="float-btn enquiry-btn" data-tooltip="Quick Enquiry"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg></a>
+  </div>
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

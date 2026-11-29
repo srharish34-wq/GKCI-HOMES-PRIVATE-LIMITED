@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Completed Projects | GKCI Homes Private Limited</title>
+  <meta name="description" content="Explore GKCI Homes' completed projects — including the 5,000 sq.ft gym and fitness studio interior in Karaikal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="completed.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="GKCI Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">GKCI Homes</span>
+          <span class="logo-tagline">Private Limited</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="dropdown">
+          <a href="services.html" class="nav-link">Services <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="services-construction.html"> Construction Services</a></li>
+            <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+            <li><a href="services-renovation.html"> Renovation & Remodeling</a></li>
+            <li><a href="services-design.html"> Design & Project Management</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="projects.html" class="nav-link active">Projects <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="projects-ongoing.html"> Ongoing Projects</a></li>
+            <li><a href="projects-completed.html"> Completed Projects</a></li>
+          </ul>
+        </li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="enquiry.html" class="btn-enquiry">Get Free Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="cp-hero">
+    <div class="cp-hero-bg">
+      <img src="images/completed-hero.jpg" alt="Completed Projects" class="cp-hero-img" />
+      <div class="cp-hero-overlay"></div>
+      <div class="cp-hero-bgtext">BUILT</div>
+    </div>
+    <div class="container">
+      <div class="cp-hero-inner">
+        <div class="cp-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <a href="projects.html">Projects</a>
+          <span>›</span>
+          <span>Completed Projects</span>
+        </div>
+        <div class="cp-badge">
+          <span class="cp-badge-icon">✅</span>
+          Delivered with Excellence
+        </div>
+        <h1 class="cp-hero-title">
+          Built to Last.<br/>
+          <span class="green-text">Delivered with Pride.</span>
+        </h1>
+        <p class="cp-hero-sub">Every project we deliver reflects our commitment to quality, timelines, and client satisfaction. Here is a look at what we have completed.</p>
+        <div class="cp-hero-stats">
+          <div class="cp-hs">
+            <span class="cp-hs-num" data-target="14">0</span><span>+</span>
+            <span class="cp-hs-label">Years of Excellence</span>
+          </div>
+          <div class="cp-hs-div"></div>
+          <div class="cp-hs">
+            <span class="cp-hs-num" data-target="2">0</span><span></span>
+            <span class="cp-hs-label">Projects Completed</span>
+          </div>
+          <div class="cp-hs-div"></div>
+          <div class="cp-hs">
+            <span class="cp-hs-num" data-target="10000">0</span><span>sq.ft</span>
+            <span class="cp-hs-label">Total Area Delivered</span>
+          </div>
+          <div class="cp-hs-div"></div>
+          <div class="cp-hs">
+            <span class="cp-hs-num" data-target="100">0</span><span>%</span>
+            <span class="cp-hs-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <div class="cp-filter-bar">
+    <div class="container">
+      <div class="cp-filter-inner">
+        <div class="cp-filter-btns">
+          <button class="cp-filter-btn active" data-filter="all">All Projects</button>
+          <button class="cp-filter-btn" data-filter="commercial">🏢 Commercial</button>
+          <button class="cp-filter-btn" data-filter="interior">🎨 Interior</button>
+        </div>
+        <div class="cp-count-display">
+          Showing <strong id="cpVisibleCount">2</strong> of <strong>2</strong> projects
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <section class="cp-projects-section">
+    <div class="container">
+      <div class="cp-grid" id="cpGrid">
+
+        <!-- CARD 1 : Karaikal Gym -->
+        <div class="cp-card" data-category="interior"
+             data-title="Gym & Fitness Studio — Karaikal"
+             data-location="Karaikal, Puducherry"
+             data-year="2025"
+             data-img="images/karaikal-gym.jpg">
+          <div class="cp-card-img">
+            <img src="images/karaikal-gym.jpg" alt="Gym and Fitness Studio Interior, Karaikal" loading="lazy" />
+            <div class="cp-done-badge">✅ Completed</div>
+            <span class="cp-cat-tag">Interior</span>
+            <div class="cp-img-overlay">
+              <button class="cp-view-btn" aria-label="View Project">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="cp-card-body">
+            <div class="cp-card-meta">
+              <span class="cp-card-loc">Karaikal, Puducherry</span>
+              <span class="cp-card-year">2025</span>
+            </div>
+            <h3 class="cp-card-title">Gym & Fitness Studio — Karaikal</h3>
+            <p class="cp-card-desc">Complete interior fit-out of a 5,000 sq.ft gym and fitness studio — workout zones, rubber flooring, mirror walls, false ceiling with LED lighting, reception and changing rooms.</p>
+            <div class="cp-card-footer">
+              <span class="cp-card-type">Gym Interior</span>
+              <span class="cp-card-area">5,000 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 : Karaikal Commercial Complex -->
+        <div class="cp-card" data-category="commercial"
+             data-title="Commercial Complex — Karaikal"
+             data-location="Karaikal, Puducherry"
+             data-year="2025"
+             data-img="images/karaikal-commercial-complex.jpg">
+          <div class="cp-card-img">
+            <img src="images/karaikal-commercial-complex.jpg" alt="Commercial Complex Karaikal" loading="lazy" />
+            <div class="cp-done-badge">✅ Completed</div>
+            <span class="cp-cat-tag">Commercial</span>
+            <div class="cp-img-overlay">
+              <button class="cp-view-btn" aria-label="View Project">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="cp-card-body">
+            <div class="cp-card-meta">
+              <span class="cp-card-loc">Karaikal, Puducherry</span>
+              <span class="cp-card-year">2025</span>
+            </div>
+            <h3 class="cp-card-title">Commercial Complex — Karaikal</h3>
+            <p class="cp-card-desc">5,000 sq.ft commercial complex with shop spaces, office areas, common circulation and parking — built with quality materials and delivered on schedule.</p>
+            <div class="cp-card-footer">
+              <span class="cp-card-type">Commercial Construction</span>
+              <span class="cp-card-area">5,000 sq.ft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Empty state -->
+        <div class="cp-empty" id="cpEmpty">
+          <div class="cp-empty-icon">🔍</div>
+          <h4>No Projects in This Category</h4>
+          <p>Please check another category or view all projects.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="cp-cta-strip">
+    <div class="container">
+      <div class="cp-cta-inner">
+        <div>
+          <h3>Inspired by What We've Built?</h3>
+          <p>Let's create your dream space together. Get a free consultation today.</p>
+        </div>
+        <div class="cp-cta-btns">
+          <a href="enquiry.html" class="cp-cta-btn-white">Start Your Project</a>
+          <a href="projects-ongoing.html" class="cp-cta-btn-outline">View Ongoing Projects →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="cp-lightbox" id="cpLightbox">
+    <div class="cp-lb-backdrop" id="cpLbBackdrop"></div>
+    <div class="cp-lb-modal">
+      <button class="cp-lb-close" id="cpLbClose">✕</button>
+      <button class="cp-lb-nav cp-lb-prev" id="cpLbPrev">‹</button>
+      <button class="cp-lb-nav cp-lb-next" id="cpLbNext">›</button>
+      <div class="cp-lb-img-wrap">
+        <img src="" alt="" id="cpLbImg" class="cp-lb-img" />
+      </div>
+      <div class="cp-lb-info">
+        <div class="cp-lb-text">
+          <h4 id="cpLbTitle"></h4>
+          <p id="cpLbSub"></p>
+        </div>
+        <div class="cp-lb-meta" id="cpLbMeta"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="GKCI Logo" />
+              <div>
+                <span class="footer-logo-name">GKCI Homes</span>
+                <span class="footer-logo-sub">Private Limited</span>
+              </div>
+            </div>
+            <p>Building Dreams, Creating Spaces, Delivering Excellence. Your trusted partner since 2010.</p>
+            <div class="footer-socials">
+              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              </a>
+              <a href="tel:+919841308772" class="social-btn call" aria-label="Call">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Projects</h4>
+            <ul class="footer-links">
+              <li><a href="projects-ongoing.html">Ongoing Projects</a></li>
+              <li><a href="projects-completed.html">Completed Projects</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul class="footer-links">
+              <li><a href="services-construction.html">Construction Services</a></li>
+              <li><a href="services-interior.html">Interior Design & Fit-Out</a></li>
+              <li><a href="services-renovation.html">Renovation & Remodeling</a></li>
+              <li><a href="services-design.html">Design & Project Mgmt</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+              <li><span class="fc-icon">📞</span><a href="tel:+919841308772">+91-9841308772</a></li>
+              <li><span class="fc-icon">📧</span><a href="mailto:chakravarthy64@gmail.com">chakravarthy64@gmail.com</a></li>
+              <li><span class="fc-icon">📍</span><span>22/12, 1st Cross Street, Shastri Nagar, Adyar, Chennai-600020</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 GKCI Homes Private Limited. All Rights Reserved.</p>
+        <p>Formerly known as <em>GK Construction and Interiors</em> | Designed with ❤️ in Chennai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <a href="https://wa.me/919841308772" target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+    </a>
+    <a href="tel:+919841308772" class="float-btn call-btn" data-tooltip="Call Us">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+    <a href="enquiry.html" class="float-btn enquiry-btn" data-tooltip="Quick Enquiry">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+    </a>
+  </div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+  <script src="completed.js"></script>
+</body>
+</html>
