@@ -526,3 +526,107 @@
 @media (max-width: 768px) {
   .eq-hero-left { min-height: 40vh; }
 }
+
+/* ============================================
+   ADD THIS TO THE VERY BOTTOM OF enquiry.css
+   (3-service chooser + separate forms)
+   ============================================ */
+
+/* hidden attribute must win over display:flex rules */
+.eq-hero-right [hidden] { display: none !important; }
+
+/* ---- Panels ---- */
+.eq-panel { display: none; animation: fadeStepIn 0.4s ease; }
+.eq-panel.active { display: block; }
+
+/* ---- Service chooser ---- */
+.eq-choose-cards { display: flex; flex-direction: column; gap: 14px; }
+.eq-choose-card {
+  display: flex; align-items: center; gap: 16px;
+  width: 100%; padding: 18px 20px;
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  text-align: left; cursor: pointer;
+  font-family: var(--font-body);
+  transition: var(--transition);
+}
+.eq-choose-card:hover {
+  border-color: var(--green-main);
+  background: var(--green-pale);
+  transform: translateX(4px);
+  box-shadow: 0 6px 22px rgba(46,125,50,0.15);
+}
+.ecc-icon {
+  flex-shrink: 0;
+  width: 56px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.9rem;
+  background: var(--green-pale);
+  border-radius: var(--radius-md);
+}
+.ecc-text { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.ecc-text strong { font-size: 1.05rem; font-weight: 700; color: var(--text-dark); }
+.ecc-text span { font-size: 0.82rem; color: var(--text-light); line-height: 1.5; }
+.ecc-arrow { font-size: 1.3rem; color: var(--green-main); transition: transform 0.3s ease; }
+.eq-choose-card:hover .ecc-arrow { transform: translateX(4px); }
+
+/* ---- Form top bar + title ---- */
+.eq-panel-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 14px;
+}
+.eq-panel-top .eq-step-badge { margin-bottom: 0; }
+.eq-change-btn {
+  background: none; border: none; cursor: pointer;
+  font-family: var(--font-body); font-size: 0.82rem; font-weight: 600;
+  color: var(--text-light); transition: color 0.2s;
+}
+.eq-change-btn:hover { color: var(--green-main); }
+.eq-form-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 800; color: var(--text-dark);
+  margin-bottom: 22px; line-height: 1.25;
+}
+
+/* ---- Section headings inside forms ---- */
+.eq-sec-title {
+  margin: 6px 0 16px;
+  padding-bottom: 8px;
+  font-size: 0.74rem; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--green-main);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---- Spacing inside forms ---- */
+.eq-form .eq-field-grid { margin-bottom: 20px; }
+.eq-form .eq-field-full { margin-bottom: 20px; }
+
+/* ---- Big radio options ---- */
+.eq-radio-lg { gap: 10px; }
+.eq-radio-lg .eq-radio {
+  flex: 1; justify-content: center;
+  padding: 13px 12px;
+  border-radius: var(--radius-md);
+  font-weight: 600; text-align: center;
+}
+
+/* ---- WhatsApp submit button ---- */
+.eq-wa-submit {
+  width: 100%;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+}
+.eq-wa-submit:hover { box-shadow: 0 8px 28px rgba(37,211,102,0.45); }
+.eq-wa-note {
+  margin-top: 12px; text-align: center;
+  font-size: 0.78rem; color: var(--text-light); line-height: 1.6;
+}
+.eq-wa-note strong { color: var(--text-dark); }
+
+@media (max-width: 480px) {
+  .eq-choose-card { padding: 14px; gap: 12px; }
+  .ecc-icon { width: 46px; height: 46px; font-size: 1.5rem; }
+  .eq-radio-lg { flex-direction: column; }
+}
