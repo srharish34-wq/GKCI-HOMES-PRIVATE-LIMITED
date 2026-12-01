@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Get Free Quote | GKCI Homes Private Limited</title>
-  <meta name="description" content="Get a free project estimate from GKCI Homes — construction, interior design, renovation, and project management across Chennai & Tamil Nadu. No obligation, quick response." />
+  <meta name="description" content="Get a free project estimate from GKCI Homes — construction, renovation, interior design and joint venture enquiries across Chennai & Tamil Nadu." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
@@ -47,14 +47,15 @@
       </ul>
       <div class="nav-actions">
         <a href="enquiry.html" class="btn-enquiry">Get Free Quote</a>
-        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </nav>
   </header>
 
   <!-- ===== HERO SPLIT ===== -->
   <section class="eq-hero">
-    <!-- Left: Visual side -->
+
+    <!-- Left: visual side -->
     <div class="eq-hero-left">
       <div class="eq-hero-bg">
         <img src="images/enquiry-hero.jpg" alt="GKCI Project" class="eq-hero-img" />
@@ -67,345 +68,664 @@
           <span class="green-text">Free Quote</span><br/>
           Today.
         </h1>
-        <p class="eq-hero-sub">Fill in the form and our expert team will contact you within 24 hours with a personalised project estimate — completely free, no obligation.</p>
+        <p class="eq-hero-sub">Choose your service, fill in a short form, and send it straight to our team on WhatsApp. We will reply with a personalised estimate — free, no obligation.</p>
 
-        <!-- Trust badges -->
         <div class="eq-trust-badges">
           <div class="eq-tb-item">
-            <span class="eq-tb-icon">⚡</span>
-            <div>
-              <strong>24-Hour Response</strong>
-              <span>We reply fast, every time</span>
-            </div>
+            <span class="eq-tb-icon">💬</span>
+            <div><strong>Sent Directly on WhatsApp</strong><span>Fast, simple, no waiting</span></div>
           </div>
           <div class="eq-tb-item">
             <span class="eq-tb-icon">🆓</span>
-            <div>
-              <strong>100% Free Estimate</strong>
-              <span>No charges, no obligation</span>
-            </div>
+            <div><strong>100% Free Estimate</strong><span>No charges, no obligation</span></div>
           </div>
           <div class="eq-tb-item">
             <span class="eq-tb-icon">🔒</span>
-            <div>
-              <strong>Your Details Are Safe</strong>
-              <span>We never share your info</span>
-            </div>
+            <div><strong>Your Details Are Safe</strong><span>We never share your info</span></div>
           </div>
         </div>
 
-        <!-- Quick stats -->
         <div class="eq-hero-stats">
-          <div class="eq-hs-item">
-            <span class="eq-hs-num">100+</span>
-            <span class="eq-hs-label">Projects Delivered</span>
-          </div>
+          <div class="eq-hs-item"><span class="eq-hs-num">100+</span><span class="eq-hs-label">Projects Delivered</span></div>
           <div class="eq-hs-div"></div>
-          <div class="eq-hs-item">
-            <span class="eq-hs-num">14+</span>
-            <span class="eq-hs-label">Years Experience</span>
-          </div>
+          <div class="eq-hs-item"><span class="eq-hs-num">14+</span><span class="eq-hs-label">Years Experience</span></div>
           <div class="eq-hs-div"></div>
-          <div class="eq-hs-item">
-            <span class="eq-hs-num">500+</span>
-            <span class="eq-hs-label">Happy Clients</span>
-          </div>
+          <div class="eq-hs-item"><span class="eq-hs-num">500+</span><span class="eq-hs-label">Happy Clients</span></div>
         </div>
       </div>
     </div>
 
-    <!-- Right: Form side -->
+    <!-- Right: form side -->
     <div class="eq-hero-right">
       <div class="eq-form-wrap" id="eq-form-wrap">
 
-        <!-- Step indicator -->
-        <div class="eq-steps">
-          <div class="eq-step active" data-step="1">
-            <div class="eq-step-num">1</div>
-            <span>Your Details</span>
+        <!-- ===== STEP 1: CHOOSE SERVICE ===== -->
+        <div class="eq-panel active" id="eqChoose">
+          <div class="eq-step-header">
+            <div class="eq-step-badge">Start Here</div>
+            <h2>What do you <span class="green-text">need?</span></h2>
+            <p>Select a service and we will show you the right enquiry form.</p>
           </div>
-          <div class="eq-step-line"></div>
-          <div class="eq-step" data-step="2">
-            <div class="eq-step-num">2</div>
-            <span>Project Info</span>
-          </div>
-          <div class="eq-step-line"></div>
-          <div class="eq-step" data-step="3">
-            <div class="eq-step-num">3</div>
-            <span>Requirements</span>
+
+          <div class="eq-choose-cards">
+            <button type="button" class="eq-choose-card" data-service="construction">
+              <span class="ecc-icon">🏗️</span>
+              <span class="ecc-text">
+                <strong>Construction</strong>
+                <span>New construction & renovation / remodeling</span>
+              </span>
+              <span class="ecc-arrow">→</span>
+            </button>
+            <button type="button" class="eq-choose-card" data-service="interior">
+              <span class="ecc-icon">🛋️</span>
+              <span class="ecc-text">
+                <strong>Interior Design</strong>
+                <span>Homes, offices, shops, restaurants & more</span>
+              </span>
+              <span class="ecc-arrow">→</span>
+            </button>
+            <button type="button" class="eq-choose-card" data-service="joint-venture">
+              <span class="ecc-icon">🤝</span>
+              <span class="ecc-text">
+                <strong>Joint Venture</strong>
+                <span>Land owners, developers & investors</span>
+              </span>
+              <span class="ecc-arrow">→</span>
+            </button>
           </div>
         </div>
 
-        <form class="eq-form" id="eqForm" novalidate>
+        <!-- ===== FORM A: CONSTRUCTION ===== -->
+        <form class="eq-form eq-panel" id="form-construction" data-title="Construction / Renovation" novalidate>
+          <div class="eq-panel-top">
+            <div class="eq-step-badge">🏗️ Construction</div>
+            <button type="button" class="eq-change-btn" data-eq-back>← Change service</button>
+          </div>
+          <h2 class="eq-form-title">Construction <span class="green-text">Enquiry</span></h2>
 
-          <!-- ===== STEP 1: PERSONAL DETAILS ===== -->
-          <div class="eq-form-step active" id="eq-step-1">
-            <div class="eq-step-header">
-              <div class="eq-step-badge">Step 1 of 3</div>
-              <h2>Your Contact <span class="green-text">Details</span></h2>
-              <p>Tell us who you are so we can get back to you with your estimate.</p>
+          <div class="eq-sec-title">Your Details</div>
+          <div class="eq-field-grid">
+            <div class="eq-field">
+              <label for="c-name">Full Name <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">👤</span>
+                <input type="text" id="c-name" data-req placeholder="Your full name" /></div>
+              <span class="eq-error">Please enter your name</span>
             </div>
-
-            <div class="eq-field-grid">
-              <div class="eq-field">
-                <label for="eq-name">Full Name <span class="eq-req">*</span></label>
-                <div class="eq-input-wrap">
-                  <span class="eq-input-icon">👤</span>
-                  <input type="text" id="eq-name" name="name" placeholder="Your full name" required />
-                </div>
-                <span class="eq-error" id="eq-err-name">Please enter your full name</span>
-              </div>
-
-              <div class="eq-field">
-                <label for="eq-phone">Phone Number <span class="eq-req">*</span></label>
-                <div class="eq-input-wrap">
-                  <span class="eq-input-icon">📞</span>
-                  <input type="tel" id="eq-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
-                </div>
-                <span class="eq-error" id="eq-err-phone">Please enter a valid phone number</span>
-              </div>
-
-              <div class="eq-field">
-                <label for="eq-email">Email Address</label>
-                <div class="eq-input-wrap">
-                  <span class="eq-input-icon">📧</span>
-                  <input type="email" id="eq-email" name="email" placeholder="your@email.com" />
-                </div>
-                <span class="eq-error" id="eq-err-email">Please enter a valid email</span>
-              </div>
-
-              <div class="eq-field">
-                <label for="eq-city">City / Location <span class="eq-req">*</span></label>
-                <div class="eq-input-wrap">
-                  <span class="eq-input-icon">📍</span>
-                  <input type="text" id="eq-city" name="city" placeholder="Chennai, Tamil Nadu" required />
-                </div>
-                <span class="eq-error" id="eq-err-city">Please enter your city</span>
-              </div>
+            <div class="eq-field">
+              <label for="c-phone">Phone Number <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📞</span>
+                <input type="tel" id="c-phone" data-req="phone" placeholder="+91 XXXXX XXXXX" /></div>
+              <span class="eq-error">Please enter a valid phone number</span>
             </div>
-
-            <div class="eq-step-footer">
-              <button type="button" class="eq-next-btn" id="eq-next-1">
-                Continue to Project Info
-                <span class="eq-btn-arrow">→</span>
-              </button>
+            <div class="eq-field">
+              <label for="c-email">Email Address</label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📧</span>
+                <input type="email" id="c-email" data-email placeholder="your@email.com" /></div>
+              <span class="eq-error">Please enter a valid email</span>
+            </div>
+            <div class="eq-field">
+              <label for="c-city">Project Location <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📍</span>
+                <input type="text" id="c-city" data-req placeholder="Area, City" /></div>
+              <span class="eq-error">Please enter the project location</span>
             </div>
           </div>
 
-          <!-- ===== STEP 2: PROJECT INFO ===== -->
-          <div class="eq-form-step" id="eq-step-2">
-            <div class="eq-step-header">
-              <div class="eq-step-badge">Step 2 of 3</div>
-              <h2>About Your <span class="green-text">Project</span></h2>
-              <p>Help us understand the scope and nature of your project.</p>
+          <div class="eq-sec-title">Project Details</div>
+          <div class="eq-field eq-field-full">
+            <label>Type of Work <span class="eq-req">*</span></label>
+            <div class="eq-radio-row eq-radio-lg" data-req-group>
+              <label class="eq-radio"><input type="radio" name="c_type" value="new" /><span>🏗️ New Construction</span></label>
+              <label class="eq-radio"><input type="radio" name="c_type" value="renovation" /><span>🔨 Renovation / Remodeling</span></label>
             </div>
+            <span class="eq-error">Please select the type of work</span>
+          </div>
 
-            <!-- Service type — visual cards -->
-            <div class="eq-field eq-field-full">
-              <label>Service Required <span class="eq-req">*</span></label>
-              <div class="eq-service-cards" id="eqServiceCards">
-                <div class="eq-sc-card" data-value="construction">
-                  <span class="eq-sc-icon">🏗️</span>
-                  <span class="eq-sc-label">Construction</span>
-                </div>
-                <div class="eq-sc-card" data-value="interior">
-                  <span class="eq-sc-icon">🏢</span>
-                  <span class="eq-sc-label">Interior Design</span>
-                </div>
-                <div class="eq-sc-card" data-value="renovation">
-                  <span class="eq-sc-icon">🔨</span>
-                  <span class="eq-sc-label">Renovation</span>
-                </div>
-                <div class="eq-sc-card" data-value="design-pm">
-                  <span class="eq-sc-icon">📐</span>
-                  <span class="eq-sc-label">Design & PM</span>
-                </div>
-                <div class="eq-sc-card" data-value="turnkey">
-                  <span class="eq-sc-icon">🔑</span>
-                  <span class="eq-sc-label">Turnkey Project</span>
-                </div>
-                <div class="eq-sc-card" data-value="other">
-                  <span class="eq-sc-icon">🤝</span>
-                  <span class="eq-sc-label">Joint Venture</span>
-                </div>
-                <div class="eq-sc-card" data-value="other">
-                  <span class="eq-sc-icon">💬</span>
-                  <span class="eq-sc-label">Other</span>
-                </div>
-
-              </div>
-              <input type="hidden" id="eq-service" name="service" />
-              <span class="eq-error" id="eq-err-service">Please select a service type</span>
+          <div class="eq-field-grid">
+            <div class="eq-field">
+              <label for="c-prop">Property Type <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🏠</span>
+                <select id="c-prop" data-req>
+                  <option value="" disabled selected>Select property type</option>
+                  <option>Independent House</option>
+                  <option>Luxury Villa</option>
+                  <option>Duplex / Row House</option>
+                  <option>Apartment Building</option>
+                  <option>Flat / Apartment (renovation)</option>
+                  <option>Commercial Complex</option>
+                  <option>Office Building</option>
+                  <option>Retail Showroom</option>
+                  <option>Industrial / Warehouse</option>
+                  <option>Restaurant / Café</option>
+                  <option>Other</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select a property type</span>
             </div>
-
-            <div class="eq-field-grid">
-              <div class="eq-field">
-                <label for="eq-proj-type">Property Type <span class="eq-req">*</span></label>
-                <div class="eq-input-wrap eq-select-wrap">
-                  <span class="eq-input-icon">🏠</span>
-                  <select id="eq-proj-type" name="property_type" required>
-                    <option value="" disabled selected>Select property type</option>
-                    <option>Independent House</option>
-                    <option>Luxury Villa</option>
-                    <option>Duplex / Row House</option>
-                    <option>Apartment / Flat</option>
-                    <option>Commercial Complex</option>
-                    <option>Office Building</option>
-                    <option>Retail Showroom</option>
-                    <option>Industrial / Warehouse</option>
-                    <option>Restaurant / Café</option>
-                    <option>Hotel / Guest House</option>
-                     <option>Joint Venture</option>
-                    <option>Other</option>
-                  </select>
-                  <span class="eq-select-arrow">▾</span>
-                </div>
-                <span class="eq-error" id="eq-err-proj-type">Please select a property type</span>
-              </div>
-
-              <div class="eq-field">
-                <label for="eq-area">Approximate Area</label>
-                <div class="eq-input-wrap eq-select-wrap">
-                  <span class="eq-input-icon">📐</span>
-                  <select id="eq-area" name="area">
-                    <option value="" disabled selected>Select area range</option>
-                    <option>Below 1,000 sq.ft</option>
-                    <option>1,000 – 2,000 sq.ft</option>
-                    <option>2,000 – 3,500 sq.ft</option>
-                    <option>3,500 – 5,000 sq.ft</option>
-                    <option>5,000 – 10,000 sq.ft</option>
-                    <option>Above 10,000 sq.ft</option>
-                    <option>Not Sure Yet</option>
-                  </select>
-                  <span class="eq-select-arrow">▾</span>
-                </div>
-              </div>
-
-              <div class="eq-field">
-                <label for="eq-budget">Budget Range <span class="eq-req">*</span></label>
-                <div class="eq-input-wrap eq-select-wrap">
-                  <span class="eq-input-icon">💰</span>
-                  <select id="eq-budget" name="budget" required>
-                    <option value="" disabled selected>Select budget range</option>
-                    <option>Below ₹5 Lakhs</option>
-                    <option>₹5 – 15 Lakhs</option>
-                    <option>₹15 – 30 Lakhs</option>
-                    <option>₹30 – 60 Lakhs</option>
-                    <option>₹60 Lakhs – 1 Crore</option>
-                    <option>Above ₹1 Crore</option>
-                    <option>Not Decided Yet</option>
-                  </select>
-                  <span class="eq-select-arrow">▾</span>
-                </div>
-                <span class="eq-error" id="eq-err-budget">Please select a budget range</span>
-              </div>
-
-              <div class="eq-field">
-                <label for="eq-timeline">Project Timeline</label>
-                <div class="eq-input-wrap eq-select-wrap">
-                  <span class="eq-input-icon">🗓️</span>
-                  <select id="eq-timeline" name="timeline">
-                    <option value="" disabled selected>When do you want to start?</option>
-                    <option>Immediately (This Month)</option>
-                    <option>1–3 Months</option>
-                    <option>3–6 Months</option>
-                    <option>6–12 Months</option>
-                    <option>Just Exploring for Now</option>
-                  </select>
-                  <span class="eq-select-arrow">▾</span>
-                </div>
-              </div>
+            <div class="eq-field">
+              <label for="c-site">Site Status <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🧭</span>
+                <select id="c-site" data-req>
+                  <option value="" disabled selected>Select site status</option>
+                  <option>Plot owned &amp; ready</option>
+                  <option>Plot purchase in progress</option>
+                  <option>Existing building (renovation)</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select the site status</span>
             </div>
-
-            <div class="eq-step-footer eq-two-btns">
-              <button type="button" class="eq-back-btn" id="eq-back-2">
-                <span>←</span> Back
-              </button>
-              <button type="button" class="eq-next-btn" id="eq-next-2">
-                Continue to Requirements
-                <span class="eq-btn-arrow">→</span>
-              </button>
+            <div class="eq-field">
+              <label for="c-area">Approx. Built-up Area <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">📐</span>
+                <select id="c-area" data-req>
+                  <option value="" disabled selected>Select area range</option>
+                  <option>Below 1,000 sq.ft</option>
+                  <option>1,000 – 2,000 sq.ft</option>
+                  <option>2,000 – 3,500 sq.ft</option>
+                  <option>3,500 – 5,000 sq.ft</option>
+                  <option>5,000 – 10,000 sq.ft</option>
+                  <option>Above 10,000 sq.ft</option>
+                  <option>Not sure yet</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select an area range</span>
+            </div>
+            <div class="eq-field eq-cond" data-when="c_type=new">
+              <label for="c-floors">Number of Floors</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🏢</span>
+                <select id="c-floors">
+                  <option value="" disabled selected>Select floors</option>
+                  <option>Ground floor only</option>
+                  <option>G + 1</option>
+                  <option>G + 2</option>
+                  <option>G + 3</option>
+                  <option>G + 4 and above</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field eq-cond" data-when="c_type=new">
+              <label for="c-mode">Construction Mode</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🧱</span>
+                <select id="c-mode">
+                  <option value="" disabled selected>Select mode</option>
+                  <option>Complete (materials + labour)</option>
+                  <option>Labour only</option>
+                  <option>Not sure</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field eq-cond" data-when="c_type=renovation">
+              <label for="c-age">Age of Building</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🕰️</span>
+                <select id="c-age">
+                  <option value="" disabled selected>Select age</option>
+                  <option>Below 5 years</option>
+                  <option>5 – 15 years</option>
+                  <option>15 – 30 years</option>
+                  <option>Above 30 years</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="c-plan">Plan / Drawings <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">📄</span>
+                <select id="c-plan" data-req>
+                  <option value="" disabled selected>Select status</option>
+                  <option>Approved plan ready</option>
+                  <option>Drawings ready, approval pending</option>
+                  <option>No drawings — need design &amp; approval help</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select the plan status</span>
+            </div>
+            <div class="eq-field">
+              <label for="c-budget">Budget Range <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">💰</span>
+                <select id="c-budget" data-req>
+                  <option value="" disabled selected>Select budget</option>
+                  <option>Below ₹5 Lakhs</option>
+                  <option>₹5 – 15 Lakhs</option>
+                  <option>₹15 – 30 Lakhs</option>
+                  <option>₹30 – 60 Lakhs</option>
+                  <option>₹60 Lakhs – 1 Crore</option>
+                  <option>Above ₹1 Crore</option>
+                  <option>Not decided yet</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select a budget range</span>
+            </div>
+            <div class="eq-field">
+              <label for="c-start">When to Start?</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🗓️</span>
+                <select id="c-start">
+                  <option value="" disabled selected>Select timeline</option>
+                  <option>Immediately (this month)</option>
+                  <option>1 – 3 months</option>
+                  <option>3 – 6 months</option>
+                  <option>6 – 12 months</option>
+                  <option>Just exploring</option>
+                </select><span class="eq-select-arrow">▾</span></div>
             </div>
           </div>
 
-          <!-- ===== STEP 3: REQUIREMENTS ===== -->
-          <div class="eq-form-step" id="eq-step-3">
-            <div class="eq-step-header">
-              <div class="eq-step-badge">Step 3 of 3</div>
-              <h2>Your <span class="green-text">Requirements</span></h2>
-              <p>Tell us more about what you need so we can give you the most accurate estimate.</p>
-            </div>
-
-            <div class="eq-field eq-field-full">
-              <label for="eq-message">Project Description <span class="eq-req">*</span></label>
-              <div class="eq-input-wrap eq-textarea-wrap">
-                <span class="eq-input-icon eq-ta-icon">💬</span>
-                <textarea id="eq-message" name="message" rows="5"
-                  placeholder="Describe your project — location details, number of floors / rooms, specific requirements, materials preference, or anything else you'd like us to know..."
-                  required></textarea>
-              </div>
-              <span class="eq-error" id="eq-err-message">Please describe your project (minimum 15 characters)</span>
-            </div>
-
-            <!-- Feature requirements checkboxes -->
-            <div class="eq-field eq-field-full">
-              <label>Features / Requirements (select all that apply)</label>
-              <div class="eq-checkboxes">
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="3d_design" /><span>3D Design / Visualization</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="modular_kitchen" /><span>Modular Kitchen</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="wardrobes" /><span>Wardrobes & Storage</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="false_ceiling" /><span>False Ceiling / Lighting</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="waterproofing" /><span>Waterproofing</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="smart_home" /><span>Smart Home / Automation</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="landscaping" /><span>Landscaping / Outdoor</span></label>
-                <label class="eq-checkbox"><input type="checkbox" name="features" value="approval" /><span>Permit / Approval Drawing</span></label>
-              </div>
-            </div>
-
-            <!-- Preferred contact method -->
-            <div class="eq-field eq-field-full">
-              <label>Preferred Contact Method</label>
-              <div class="eq-radio-row">
-                <label class="eq-radio"><input type="radio" name="contact_pref" value="phone" checked /><span>📞 Phone Call</span></label>
-                <label class="eq-radio"><input type="radio" name="contact_pref" value="whatsapp" /><span>💬 WhatsApp</span></label>
-                <label class="eq-radio"><input type="radio" name="contact_pref" value="email" /><span>📧 Email</span></label>
-                <label class="eq-radio"><input type="radio" name="contact_pref" value="visit" /><span>🏠 Office Visit</span></label>
-              </div>
-            </div>
-
-            <div class="eq-step-footer eq-two-btns">
-              <button type="button" class="eq-back-btn" id="eq-back-3">
-                <span>←</span> Back
-              </button>
-              <button type="submit" class="eq-submit-btn" id="eqSubmitBtn">
-                <span class="eq-btn-text">Submit Enquiry</span>
-                <span class="eq-btn-icon">🚀</span>
-                <span class="eq-btn-loader" id="eqLoader"></span>
-              </button>
+          <div class="eq-field eq-field-full eq-cond" data-when="c_type=renovation">
+            <label>Renovation Scope (select all that apply)</label>
+            <div class="eq-checkboxes">
+              <label class="eq-checkbox"><input type="checkbox" value="Structural repairs" /><span>Structural repairs</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Kitchen" /><span>Kitchen</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Bathrooms" /><span>Bathrooms</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Waterproofing" /><span>Waterproofing</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Flooring" /><span>Flooring</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Painting" /><span>Painting</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Electrical / Plumbing" /><span>Electrical / Plumbing</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Facade / Exterior" /><span>Facade / Exterior</span></label>
             </div>
           </div>
 
-          <!-- ===== SUCCESS STATE ===== -->
-          <div class="eq-success" id="eqSuccess">
-            <div class="eq-success-icon">🎉</div>
-            <h2>Enquiry Submitted<br/>Successfully!</h2>
-            <p>Thank you! Our team will review your requirements and contact you within <strong>24 hours</strong> with a personalised estimate.</p>
-            <div class="eq-success-ref">
-              Your Reference: <strong id="eqRefNum"></strong>
-            </div>
-            <div class="eq-success-actions">
-              <a href="tel:+919841308772" class="eq-success-call">
-                <span>📞</span> Call Us Now: +91-9841308772
-              </a>
-              <a href="https://wa.me/919841308772" target="_blank" class="eq-success-wa">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
-                Chat on WhatsApp
-              </a>
-            </div>
-            <a href="index.html" class="eq-back-home">← Back to Home</a>
+          <div class="eq-field eq-field-full">
+            <label for="c-msg">Additional Details</label>
+            <div class="eq-input-wrap eq-textarea-wrap"><span class="eq-input-icon eq-ta-icon">💬</span>
+              <textarea id="c-msg" rows="3" placeholder="Anything else we should know — rooms, special requirements, deadlines..."></textarea></div>
           </div>
 
+          <div class="eq-field eq-field-full">
+            <label>Best Time to Contact</label>
+            <div class="eq-radio-row">
+              <label class="eq-radio"><input type="radio" name="c_time" value="Morning" /><span>Morning</span></label>
+              <label class="eq-radio"><input type="radio" name="c_time" value="Afternoon" /><span>Afternoon</span></label>
+              <label class="eq-radio"><input type="radio" name="c_time" value="Evening" /><span>Evening</span></label>
+              <label class="eq-radio"><input type="radio" name="c_time" value="Anytime" checked /><span>Anytime</span></label>
+            </div>
+          </div>
+
+          <div class="eq-step-footer">
+            <button type="submit" class="eq-submit-btn eq-wa-submit">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              <span class="eq-btn-text">Send Enquiry on WhatsApp</span>
+            </button>
+            <p class="eq-wa-note">This opens WhatsApp with your details filled in. Tap <strong>Send</strong> to deliver it to our team.</p>
+          </div>
         </form>
+
+        <!-- ===== FORM B: INTERIOR ===== -->
+        <form class="eq-form eq-panel" id="form-interior" data-title="Interior Design" novalidate>
+          <div class="eq-panel-top">
+            <div class="eq-step-badge">🛋️ Interior Design</div>
+            <button type="button" class="eq-change-btn" data-eq-back>← Change service</button>
+          </div>
+          <h2 class="eq-form-title">Interior Design <span class="green-text">Enquiry</span></h2>
+
+          <div class="eq-sec-title">Your Details</div>
+          <div class="eq-field-grid">
+            <div class="eq-field">
+              <label for="i-name">Full Name <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">👤</span>
+                <input type="text" id="i-name" data-req placeholder="Your full name" /></div>
+              <span class="eq-error">Please enter your name</span>
+            </div>
+            <div class="eq-field">
+              <label for="i-phone">Phone Number <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📞</span>
+                <input type="tel" id="i-phone" data-req="phone" placeholder="+91 XXXXX XXXXX" /></div>
+              <span class="eq-error">Please enter a valid phone number</span>
+            </div>
+            <div class="eq-field">
+              <label for="i-email">Email Address</label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📧</span>
+                <input type="email" id="i-email" data-email placeholder="your@email.com" /></div>
+              <span class="eq-error">Please enter a valid email</span>
+            </div>
+            <div class="eq-field">
+              <label for="i-city">Property Location <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📍</span>
+                <input type="text" id="i-city" data-req placeholder="Area, City" /></div>
+              <span class="eq-error">Please enter the location</span>
+            </div>
+          </div>
+
+          <div class="eq-sec-title">Interior Details</div>
+          <div class="eq-field eq-field-full">
+            <label>Type of Space <span class="eq-req">*</span></label>
+            <div class="eq-radio-row eq-radio-lg" data-req-group>
+              <label class="eq-radio"><input type="radio" name="i_space" value="residential" /><span>🏠 Residential</span></label>
+              <label class="eq-radio"><input type="radio" name="i_space" value="commercial" /><span>🖥️ Commercial</span></label>
+              <label class="eq-radio"><input type="radio" name="i_space" value="hospitality" /><span>🍽️ Hospitality</span></label>
+            </div>
+            <span class="eq-error">Please select the type of space</span>
+          </div>
+
+          <div class="eq-field-grid">
+            <div class="eq-field">
+              <label for="i-prop">Property Type <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🏢</span>
+                <select id="i-prop" data-req>
+                  <option value="" disabled selected>Select property type</option>
+                  <option>Apartment / Flat</option>
+                  <option>Independent House</option>
+                  <option>Villa</option>
+                  <option>Duplex / Row House</option>
+                  <option>Office</option>
+                  <option>Retail Store / Showroom</option>
+                  <option>Restaurant / Café</option>
+                  <option>Hotel / Guest House</option>
+                  <option>Gym / Clinic / Studio</option>
+                  <option>Other</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select a property type</span>
+            </div>
+            <div class="eq-field eq-cond" data-when="i_space=residential">
+              <label for="i-bhk">Home Size (BHK)</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🛏️</span>
+                <select id="i-bhk">
+                  <option value="" disabled selected>Select size</option>
+                  <option>1 BHK</option>
+                  <option>2 BHK</option>
+                  <option>3 BHK</option>
+                  <option>4 BHK</option>
+                  <option>5 BHK and above</option>
+                  <option>Villa / Independent House</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="i-status">Property Status <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🧭</span>
+                <select id="i-status" data-req>
+                  <option value="" disabled selected>Select status</option>
+                  <option>Under construction (possession soon)</option>
+                  <option>Ready — not yet occupied</option>
+                  <option>Occupied — redesign / makeover</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select the property status</span>
+            </div>
+            <div class="eq-field">
+              <label for="i-area">Area (sq.ft) <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📐</span>
+                <input type="text" id="i-area" data-req placeholder="e.g. 1,200 sq.ft" /></div>
+              <span class="eq-error">Please enter the approximate area</span>
+            </div>
+            <div class="eq-field">
+              <label for="i-plan">Floor Plan Available?</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">📄</span>
+                <select id="i-plan">
+                  <option value="" disabled selected>Select</option>
+                  <option>Yes, I have a floor plan</option>
+                  <option>No, need site measurement</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="i-style">Preferred Style</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🎨</span>
+                <select id="i-style">
+                  <option value="" disabled selected>Select style</option>
+                  <option>Modern</option>
+                  <option>Contemporary</option>
+                  <option>Luxury</option>
+                  <option>Traditional</option>
+                  <option>Minimalist</option>
+                  <option>Industrial</option>
+                  <option>Not sure — need suggestions</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="i-budget">Budget Range <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">💰</span>
+                <select id="i-budget" data-req>
+                  <option value="" disabled selected>Select budget</option>
+                  <option>Below ₹3 Lakhs</option>
+                  <option>₹3 – 6 Lakhs</option>
+                  <option>₹6 – 12 Lakhs</option>
+                  <option>₹12 – 25 Lakhs</option>
+                  <option>₹25 – 50 Lakhs</option>
+                  <option>Above ₹50 Lakhs</option>
+                  <option>Not decided yet</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select a budget range</span>
+            </div>
+            <div class="eq-field">
+              <label for="i-start">When to Start?</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🗓️</span>
+                <select id="i-start">
+                  <option value="" disabled selected>Select timeline</option>
+                  <option>Immediately (this month)</option>
+                  <option>1 – 3 months</option>
+                  <option>3 – 6 months</option>
+                  <option>Just exploring</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+          </div>
+
+          <div class="eq-field eq-field-full">
+            <label>Scope of Work <span class="eq-req">*</span></label>
+            <div class="eq-radio-row" data-req-group>
+              <label class="eq-radio"><input type="radio" name="i_scope" value="Full interior" /><span>Full Interior</span></label>
+              <label class="eq-radio"><input type="radio" name="i_scope" value="Selected areas only" /><span>Selected Areas Only</span></label>
+            </div>
+            <span class="eq-error">Please select the scope of work</span>
+          </div>
+
+          <div class="eq-field eq-field-full">
+            <label>Areas / Items Required (select all that apply)</label>
+            <div class="eq-checkboxes">
+              <label class="eq-checkbox"><input type="checkbox" value="Modular kitchen" /><span>Modular Kitchen</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Wardrobes" /><span>Wardrobes</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Living room" /><span>Living Room</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Bedrooms" /><span>Bedrooms</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="False ceiling" /><span>False Ceiling</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="TV unit" /><span>TV Unit</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Pooja unit" /><span>Pooja Unit</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Lighting" /><span>Lighting</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Furniture" /><span>Furniture</span></label>
+              <label class="eq-checkbox"><input type="checkbox" value="Flooring / Painting" /><span>Flooring / Painting</span></label>
+            </div>
+          </div>
+
+          <div class="eq-field eq-field-full">
+            <label for="i-msg">Additional Details</label>
+            <div class="eq-input-wrap eq-textarea-wrap"><span class="eq-input-icon eq-ta-icon">💬</span>
+              <textarea id="i-msg" rows="3" placeholder="Describe your ideas, colours, brand needs or any special requirements..."></textarea></div>
+          </div>
+
+          <div class="eq-field eq-field-full">
+            <label>Best Time to Contact</label>
+            <div class="eq-radio-row">
+              <label class="eq-radio"><input type="radio" name="i_time" value="Morning" /><span>Morning</span></label>
+              <label class="eq-radio"><input type="radio" name="i_time" value="Afternoon" /><span>Afternoon</span></label>
+              <label class="eq-radio"><input type="radio" name="i_time" value="Evening" /><span>Evening</span></label>
+              <label class="eq-radio"><input type="radio" name="i_time" value="Anytime" checked /><span>Anytime</span></label>
+            </div>
+          </div>
+
+          <div class="eq-step-footer">
+            <button type="submit" class="eq-submit-btn eq-wa-submit">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              <span class="eq-btn-text">Send Enquiry on WhatsApp</span>
+            </button>
+            <p class="eq-wa-note">This opens WhatsApp with your details filled in. Tap <strong>Send</strong> to deliver it to our team.</p>
+          </div>
+        </form>
+
+        <!-- ===== FORM C: JOINT VENTURE ===== -->
+        <form class="eq-form eq-panel" id="form-joint-venture" data-title="Joint Venture" novalidate>
+          <div class="eq-panel-top">
+            <div class="eq-step-badge">🤝 Joint Venture</div>
+            <button type="button" class="eq-change-btn" data-eq-back>← Change service</button>
+          </div>
+          <h2 class="eq-form-title">Joint Venture <span class="green-text">Enquiry</span></h2>
+
+          <div class="eq-sec-title">Your Details</div>
+          <div class="eq-field-grid">
+            <div class="eq-field">
+              <label for="j-name">Full Name <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">👤</span>
+                <input type="text" id="j-name" data-req placeholder="Your full name" /></div>
+              <span class="eq-error">Please enter your name</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-phone">Phone Number <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📞</span>
+                <input type="tel" id="j-phone" data-req="phone" placeholder="+91 XXXXX XXXXX" /></div>
+              <span class="eq-error">Please enter a valid phone number</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-email">Email Address</label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📧</span>
+                <input type="email" id="j-email" data-email placeholder="your@email.com" /></div>
+              <span class="eq-error">Please enter a valid email</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-city">Your City <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">🏙️</span>
+                <input type="text" id="j-city" data-req placeholder="City" /></div>
+              <span class="eq-error">Please enter your city</span>
+            </div>
+          </div>
+
+          <div class="eq-sec-title">Land &amp; Venture Details</div>
+          <div class="eq-field eq-field-full">
+            <label>I am a <span class="eq-req">*</span></label>
+            <div class="eq-radio-row eq-radio-lg" data-req-group>
+              <label class="eq-radio"><input type="radio" name="j_role" value="Landowner" /><span>🌍 Landowner</span></label>
+              <label class="eq-radio"><input type="radio" name="j_role" value="Builder / Developer" /><span>🏗️ Developer</span></label>
+              <label class="eq-radio"><input type="radio" name="j_role" value="Investor" /><span>💼 Investor</span></label>
+            </div>
+            <span class="eq-error">Please select who you are</span>
+          </div>
+
+          <div class="eq-field-grid">
+            <div class="eq-field">
+              <label for="j-loc">Land Location <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📍</span>
+                <input type="text" id="j-loc" data-req placeholder="Area, City / Survey no." /></div>
+              <span class="eq-error">Please enter the land location</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-extent">Land Extent <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📐</span>
+                <input type="text" id="j-extent" data-req placeholder="e.g. 2,400 sq.ft / 4 cents" /></div>
+              <span class="eq-error">Please enter the land extent</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-type">Land Type <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🧭</span>
+                <select id="j-type" data-req>
+                  <option value="" disabled selected>Select land type</option>
+                  <option>Residential</option>
+                  <option>Commercial</option>
+                  <option>Mixed use</option>
+                  <option>Industrial</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select the land type</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-road">Road Width in Front</label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">🛣️</span>
+                <input type="text" id="j-road" placeholder="e.g. 30 ft" /></div>
+            </div>
+            <div class="eq-field">
+              <label for="j-title">Title / Ownership <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">📜</span>
+                <select id="j-title" data-req>
+                  <option value="" disabled selected>Select status</option>
+                  <option>Clear title — sole ownership</option>
+                  <option>Joint ownership / family property</option>
+                  <option>Under loan / mortgage</option>
+                  <option>Legal matter pending</option>
+                  <option>Not sure</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select the ownership status</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-approval">Layout / Approval Status</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">✅</span>
+                <select id="j-approval">
+                  <option value="" disabled selected>Select status</option>
+                  <option>DTCP / CMDA approved</option>
+                  <option>Not approved yet</option>
+                  <option>Not sure</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="j-existing">Current Land Status</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🏚️</span>
+                <select id="j-existing">
+                  <option value="" disabled selected>Select status</option>
+                  <option>Vacant land</option>
+                  <option>Old building to be demolished</option>
+                  <option>Occupied / tenants present</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="j-project">Proposed Project</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🏢</span>
+                <select id="j-project">
+                  <option value="" disabled selected>Select project type</option>
+                  <option>Apartments</option>
+                  <option>Villas / Row houses</option>
+                  <option>Commercial complex</option>
+                  <option>Mixed use</option>
+                  <option>Open to suggestions</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
+              <label for="j-model">Preferred JV Model <span class="eq-req">*</span></label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🤝</span>
+                <select id="j-model" data-req>
+                  <option value="" disabled selected>Select model</option>
+                  <option>Area sharing</option>
+                  <option>Revenue sharing</option>
+                  <option>Fixed amount + share</option>
+                  <option>Open to discuss</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+              <span class="eq-error">Please select a JV model</span>
+            </div>
+            <div class="eq-field">
+              <label for="j-share">Expected Share</label>
+              <div class="eq-input-wrap"><span class="eq-input-icon">📊</span>
+                <input type="text" id="j-share" placeholder="e.g. 40 : 60" /></div>
+            </div>
+            <div class="eq-field">
+              <label for="j-start">Preferred Timeline</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🗓️</span>
+                <select id="j-start">
+                  <option value="" disabled selected>Select timeline</option>
+                  <option>Immediately</option>
+                  <option>1 – 3 months</option>
+                  <option>3 – 6 months</option>
+                  <option>Just exploring</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+          </div>
+
+          <div class="eq-field eq-field-full">
+            <label for="j-msg">Additional Details</label>
+            <div class="eq-input-wrap eq-textarea-wrap"><span class="eq-input-icon eq-ta-icon">💬</span>
+              <textarea id="j-msg" rows="3" placeholder="Landmarks, surrounding area, expectations, or any other information..."></textarea></div>
+          </div>
+
+          <div class="eq-field eq-field-full">
+            <label>Best Time to Contact</label>
+            <div class="eq-radio-row">
+              <label class="eq-radio"><input type="radio" name="j_time" value="Morning" /><span>Morning</span></label>
+              <label class="eq-radio"><input type="radio" name="j_time" value="Afternoon" /><span>Afternoon</span></label>
+              <label class="eq-radio"><input type="radio" name="j_time" value="Evening" /><span>Evening</span></label>
+              <label class="eq-radio"><input type="radio" name="j_time" value="Anytime" checked /><span>Anytime</span></label>
+            </div>
+          </div>
+
+          <div class="eq-step-footer">
+            <button type="submit" class="eq-submit-btn eq-wa-submit">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              <span class="eq-btn-text">Send Enquiry on WhatsApp</span>
+            </button>
+            <p class="eq-wa-note">This opens WhatsApp with your details filled in. Tap <strong>Send</strong> to deliver it to our team.</p>
+          </div>
+        </form>
+
+        <!-- ===== SUCCESS ===== -->
+        <div class="eq-success" id="eqSuccess">
+          <div class="eq-success-icon">💬</div>
+          <h2>Almost Done —<br/>Tap Send in WhatsApp</h2>
+          <p>WhatsApp should now be open with your enquiry filled in. <strong>Your enquiry reaches us only after you press Send</strong> in WhatsApp.</p>
+          <div class="eq-success-ref">Your Reference: <strong id="eqRefNum"></strong></div>
+          <div class="eq-success-actions">
+            <a href="#" target="_blank" rel="noopener" class="eq-success-wa" id="eqWaAgain">Open WhatsApp Again</a>
+            <a href="tel:+919841308772" class="eq-success-call"><span>📞</span> Call Us</a>
+          </div>
+          <a href="index.html" class="eq-back-home">← Back to Home</a>
+        </div>
+
       </div>
     </div>
   </section>
@@ -419,13 +739,8 @@
           <span class="eq-cs-val">Our experts are available Mon–Sat, 9 AM – 7 PM</span>
         </div>
         <div class="eq-cs-actions">
-          <a href="tel:+919841308772" class="eq-cs-btn phone">
-            <span>📞</span> +91-9841308772
-          </a>
-          <a href="https://wa.me/919841308772?text=Hello! I'd like a free quote for my project." target="_blank" class="eq-cs-btn wa">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
-            WhatsApp Us
-          </a>
+          <a href="tel:+919841308772" class="eq-cs-btn phone"><span>📞</span> +91-9841308772</a>
+          <a href="https://wa.me/919841308772?text=Hello! I'd like a free quote for my project." target="_blank" class="eq-cs-btn wa">WhatsApp Us</a>
         </div>
       </div>
     </div>
@@ -443,7 +758,7 @@
             </div>
             <p>Building Dreams, Creating Spaces, Delivering Excellence. Your trusted partner since 2010.</p>
             <div class="footer-socials">
-              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+              <a href="https://wa.me/919841308772" target="_blank" class="social-btn wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
               <a href="tel:+919841308772" class="social-btn call" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
             </div>
           </div>
@@ -487,10 +802,10 @@
 
   <!-- Floating Buttons -->
   <div class="floating-buttons" id="floatingButtons">
-    <a href="https://wa.me/919841308772?text=Hello! I'd like a free quote." target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+    <a href="https://wa.me/919841308772?text=Hello! I'd like a free quote." target="_blank" class="float-btn whatsapp-btn" data-tooltip="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.845L0 24l6.335-1.5C8.044 23.447 9.984 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
     <a href="tel:+919841308772" class="float-btn call-btn" data-tooltip="Call Us Now"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
   </div>
-  <button class="back-to-top" id="backToTop">↑</button>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
   <script src="script.js"></script>
   <script src="enquiry.js"></script>
