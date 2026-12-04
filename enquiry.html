@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+=<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -614,15 +614,23 @@
                 <input type="text" id="j-road" placeholder="e.g. 30 ft" /></div>
             </div>
             <div class="eq-field">
+              <label for="j-facing">Plot Facing</label>
+              <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">🧭</span>
+                <select id="j-facing">
+                  <option value="" disabled selected>Select direction</option>
+                  <option>North</option>
+                  <option>South</option>
+                  <option>East</option>
+                  <option>West</option>
+                </select><span class="eq-select-arrow">▾</span></div>
+            </div>
+            <div class="eq-field">
               <label for="j-title">Title / Ownership <span class="eq-req">*</span></label>
               <div class="eq-input-wrap eq-select-wrap"><span class="eq-input-icon">📜</span>
                 <select id="j-title" data-req>
                   <option value="" disabled selected>Select status</option>
                   <option>Clear title — sole ownership</option>
                   <option>Joint ownership / family property</option>
-                  <option>Under loan / mortgage</option>
-                  <option>Legal matter pending</option>
-                  <option>Not sure</option>
                 </select><span class="eq-select-arrow">▾</span></div>
               <span class="eq-error">Please select the ownership status</span>
             </div>
